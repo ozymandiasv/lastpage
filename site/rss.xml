@@ -4,6 +4,13 @@
   <link>https://lastpage-oiv.vercel.app</link>
   <description>Essays, blogs, reviews, notes and verse by O IV.</description>
   <item>
+    <title>untitled-19</title>
+    <link>https://lastpage-oiv.vercel.app/note/untitled-19/</link>
+    <guid>https://lastpage-oiv.vercel.app/note/untitled-19/</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Best of luck Opposition, wait, mostly Congress.</description>
+  </item>
+  <item>
     <title>Gerrymandering: You Don't Have to Change the Votes</title>
     <link>https://lastpage-oiv.vercel.app/blog/gerrymandering-you-dont-have-to-change-the-votes/</link>
     <guid>https://lastpage-oiv.vercel.app/blog/gerrymandering-you-dont-have-to-change-the-votes/</guid>
@@ -275,12 +282,5 @@
     <guid>https://lastpage-oiv.vercel.app/blog/lulas-victory-is-bigger-than-brazil/</guid>
     <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
     <description>A victory for the Brazilian left, a setback for Trump's political ambitions, and a little more hope for the Amazon and the planet.</description>
-  </item>
-  <item>
-    <title>The Internet Is Showing Its Cracks, and Quantum Computing Is Waiting</title>
-    <link>https://lastpage-oiv.vercel.app/essay/the-internet-is-showing-its-cracks-and-quantum-computing-is-waiting/</link>
-    <guid>https://lastpage-oiv.vercel.app/essay/the-internet-is-showing-its-cracks-and-quantum-computing-is-waiting/</guid>
-    <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
-    <description>A critical flaw in PHP has exposed how fragile our digital world can be. As AI accelerates cyberattacks and quantum computing threatens the foundations of encryption, the internet we know may be approaching its biggest transformation yet.</description>
   </item>
 </channel></rss>

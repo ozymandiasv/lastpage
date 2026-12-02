@@ -1,0 +1,32 @@
+---
+type: "Blog"
+published: true
+date: "2026-12-02"
+publishStatus: "published"
+tags:
+  - Warren Buffett
+  - Michael Caine
+  - Billionaires
+  - Philanthropy
+  - Cinema
+  - Legacy
+title: "Two Men, Two Very Different Legacies"
+subtitle: "Warren Buffett gave away billions while arguing that the rich should pay more tax. Michael Caine gave us decades of extraordinary performances, even if his politics often left me scratching my head."
+category: "Media"
+cover: "/assets/uploads/1796174357349-Watercolour_Portrait_of_Two_Dignified_Gentlemen.avif"
+preview: "I hate billionaires and I detested Michael Caine's politics, but both men leave behind complex legacies that deserve an honest accounting."
+---
+
+Warren Buffett and Michael Caine died, and it feels strange to lose two people who occupied such different places in my mind. One was a billionaire investor who spent much of his life making money and then giving away enormous amounts of it, while the other was an actor who could make a scene memorable with barely a movement of his face. I have very different things to say about both men, and I don't think either of them needs to be turned into a flawless saint simply because they are no longer here. Buffett was a billionaire, and I hate billionaires. Caine was a brilliant actor whose politics I often disagreed with. But there are things worth acknowledging, and there are legacies worth remembering honestly.
+
+## Warren Buffett: A Good Billionaire, If Such a Thing Exists
+
+Warren Buffett pledged to give more than 99% of his wealth to philanthropy, and he had already donated over $76 billion by the time of his death. His foundations supported a variety of causes, from food security and education to reproductive health, including helping finance the development of RU-486, the abortion medication. He also supported work addressing poverty, humanitarian issues and other causes around the world. That's an extraordinary amount of money doing some genuinely useful things, and I don't want to dismiss it simply because I dislike the system that allowed him to accumulate so much wealth in the first place. He lived in a relatively ordinary house, drove an old car, and was often described as a thoughtful and decent person by those who knew him. He wasn't involved in the kind of grotesque billionaire excesses that have become increasingly familiar, and from what I've heard, he was genuinely good to people around him. If there is such a thing as a good billionaire, Buffett probably came as close as one could.
+
+But here's the part that bothers me. Buffett's fortune was still enormous when he died, and the plan is for the bulk of it to be distributed through charitable foundations managed by his children, with the shares to be disposed of by the end of 2034. That's generous, no doubt, but why wait? Why spend a lifetime accumulating more money than one could ever use and then leave the rest to be distributed after death? And then there's the tax question. ProPublica's 2021 investigation found that between 2014 and 2018, Buffett paid taxes equal to just 0.1% of the growth in his wealth. That wasn't his lifetime effective tax rate, but it still tells us something about how the system works when wealth grows through appreciating assets rather than ordinary wages. The irony is that Buffett himself openly criticised this arrangement. "There's class warfare, all right, but it's my class, the rich class, that's making war, and we're winning." He argued that the rich should pay more, and he supported closing loopholes. Yet the system still allowed him to pay a remarkably small share of the wealth he accumulated. Charity is good, but it is not the same as taxation. You and I contribute to charities too, but we also pay taxes that fund public goods, theoretically decided through democratic institutions rather than the preferences of a handful of wealthy people. If billionaires paid a fairer share, that money could help fund universal healthcare, public transport, clean energy and countless other things that should not depend on the whims of a charitable board. I hate billionaires, and that includes Buffett. But I respect the man, his generosity, his advocacy for higher taxes and his willingness to acknowledge the absurdity of the system that made him so rich.
+
+## Michael Caine: A Charming Ass, But What an Actor
+
+Michael Caine was a great actor, and I don't think there's much argument to be made about that. He could do so much with so little, and sometimes the smallest gesture was enough to tell you everything a character was feeling. In *The Dark Knight Rises*, when Alfred sees Bruce across the café, Caine gives him that tiny nod. You can see the relief on his face before he even moves, and that moment has stayed with me more than many grand dramatic scenes. He had this extraordinary ability to make a character feel lived-in without overdoing anything. He could be funny, vulnerable, stern, affectionate or quietly devastating, often within the same scene. His career stretched across generations, and he gave us performances in films that people will continue to watch long after all of us are gone. I will miss that ability of his to do so much with so little. There are actors who demand your attention, and then there are actors like Caine who make you realise that sometimes the most powerful thing a person can do on screen is simply look at someone.
+
+But politically, Caine was a very different man from the one I admired on screen. He was a Thatcherite, a Conservative, a supporter of Brexit, and he often argued that wealthy people should not be taxed too heavily because they might leave the country. He had his own reasons and his own experiences, but I find that position difficult to reconcile with the kind of society I want to live in. He was also willing to engage with AI, including lending his voice to research intended to help protect actors and the public from harmful deepfakes, though I wouldn't necessarily call that blanket support for every use of AI. My honest opinion of him is that he was a bit of an ass, but a charming ass nonetheless. And I think he would have respected that more than pretending he was flawless just because he was a beloved actor. He was a complicated man, and that's fine. I don't need to agree with his politics to appreciate what he did for cinema. I can disagree with him about taxes, Brexit and the role of the wealthy, while still recognising that he was one of the great actors of his generation. Deep respect to Michael Caine. I'll miss him.

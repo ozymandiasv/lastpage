@@ -142,10 +142,10 @@ button { font-family: inherit; }
 }
 .hero-side { display: flex; flex-direction: column; gap: 20px; }
 .hero-side-post, .hero-main { text-decoration: none; color: inherit; display: block; }
-.hero-side-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: var(--radius-sm); margin-bottom: 10px; background: var(--bg3); }
+.hero-side-img { width: 100%; aspect-ratio: 4/3; object-fit: contain; border-radius: var(--radius-sm); margin-bottom: 10px; background: var(--bg3); }
 .hero-side-title { font-family: var(--serif); font-size: 15px; line-height: 1.4; font-weight: 600; margin-bottom: 6px; }
 .hero-side-meta { font-size: 11px; color: var(--text3); }
-.hero-main-img { width: 100%; aspect-ratio: 16/11; object-fit: cover; border-radius: var(--radius); margin-bottom: 16px; background: var(--bg3); }
+.hero-main-img { width: 100%; aspect-ratio: 4/3; object-fit: contain; border-radius: var(--radius); margin-bottom: 16px; background: var(--bg3); }
 .hero-main-title { font-family: var(--serif); font-size: 26px; line-height: 1.28; font-weight: 700; margin-bottom: 8px; }
 .hero-main-sub { font-size: 14px; color: var(--text2); line-height: 1.55; margin-bottom: 10px; }
 .hero-main-meta { font-size: 12px; color: var(--text3); }
@@ -181,7 +181,7 @@ button { font-family: inherit; }
 @media (min-width: 901px) {
   .card-row > a:nth-child(6) { display: none; }
 }
-.essay-card-img, .blog-card-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: var(--bg3); }
+.essay-card-img, .blog-card-img { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--bg3); }
 .essay-card-title, .blog-card-title { font-family: var(--serif); font-size: 14.5px; font-weight: 600; line-height: 1.38; padding: 12px 14px 4px; }
 .essay-card-meta, .blog-card-meta { font-size: 11px; color: var(--text3); padding: 0 14px 14px; }
 
@@ -225,7 +225,7 @@ button { font-family: inherit; }
 .recent-post-title { font-family: var(--serif); font-size: 16px; font-weight: 600; line-height: 1.35; }
 .recent-post-sub { font-size: 12.5px; color: var(--text2); margin-top: 4px; line-height: 1.5; }
 .recent-post-meta { font-size: 11px; color: var(--text3); margin-top: 8px; }
-.recent-post-img { width: 78px; height: 78px; object-fit: cover; border-radius: var(--radius-sm); flex: 0 0 auto; background: var(--bg3); }
+.recent-post-img { width: 104px; aspect-ratio: 4/3; height: auto; object-fit: contain; border-radius: var(--radius-sm); flex: 0 0 auto; background: var(--bg3); }
 
 .recent-pagination { display: flex; align-items: center; justify-content: space-between; padding: 16px 0 0; border-top: 0.5px solid var(--border2); margin-top: 8px; }
 .pag-btn { background: none; border: 0.5px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 12px; color: var(--text2); cursor: pointer; transition: all .15s; }
@@ -270,8 +270,8 @@ button { font-family: inherit; }
 .post-eyebrow a { color: var(--text3); text-decoration: none; } .post-eyebrow a:hover { color: var(--text); }
 .post-h1 { font-family: var(--serif); font-size: 40px; line-height: 1.18; font-weight: 700; margin: 0 0 12px; }
 .post-subtitle { font-family: var(--serif); font-size: 18px; font-style: italic; color: var(--text2); line-height: 1.55; margin: 0 0 24px; }
-.post-feat-img { margin: 0 0 32px; border-radius: var(--radius); overflow: hidden; }
-.post-feat-img img { width: 100%; }
+.post-feat-img { aspect-ratio: 4/3; margin: 0 0 32px; border-radius: var(--radius); overflow: hidden; background: var(--bg3); }
+.post-feat-img img { width: 100%; height: 100%; object-fit: contain; }
 
 .review-meta-box {
   display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
@@ -440,7 +440,7 @@ button { font-family: inherit; }
 .notes-feed-meta { font-size: 11.5px; color: var(--text3); margin-top: 10px; }
 
 .review-list-card { display: flex; gap: 16px; text-decoration: none; color: inherit; padding: 18px 0; border-bottom: 0.5px solid var(--border2); }
-.review-list-img { width: 84px; height: 84px; object-fit: cover; border-radius: var(--radius-sm); background: var(--bg3); flex: 0 0 auto; }
+.review-list-img { width: 112px; aspect-ratio: 4/3; height: auto; object-fit: contain; border-radius: var(--radius-sm); background: var(--bg3); flex: 0 0 auto; }
 .review-list-body { flex: 1; min-width: 0; }
 .review-list-stars { color: var(--accent); font-size: 13px; margin-top: 4px; }
 

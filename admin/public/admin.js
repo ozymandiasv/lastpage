@@ -327,6 +327,7 @@
               <label id="eDateLabel">Date</label>
               <input type="date" id="eDate" value="${esc(post.data.scheduledDate || post.data.date || new Date().toISOString().slice(0,10))}" style="width:100%;">
               <div id="eScheduleNote" class="small-note" style="margin-top:6px;">Scheduled posts publish automatically at 10:00 AM IST on the selected date.</div>
+              <button type="button" class="btn btn-sm" id="eScheduleTomorrow" style="margin-top:6px;width:100%;">⏰ Schedule tomorrow at 10:00 AM</button>
             </div>
           </div>
 
@@ -363,26 +364,26 @@
 
           <div class="panel" id="aiPanel">
             <div class="panel-title">AI Writing Assistant</div>
-            <div class="small-note" style="margin-bottom:10px;">Write a raw draft or gist. AI rewrites in your distinct voice (intro hook, no heading on first paragraph, thematic section headings, tags &amp; preview text).</div>
+            <div class="small-note" style="margin-bottom:10px;">Select any combination of tools to run together on your draft.</div>
             <div class="ai-actions">
               <label class="ai-option">
-                <input type="radio" name="aiTool" class="ai-tool-radio" value="rewrite" checked>
-                <span><b>✨ Complete Rewrite in My Voice</b><small>Full essay/blog in your language + opening hook + subheadings + tags + preview.</small></span>
+                <input type="checkbox" class="ai-tool-checkbox" value="grammar" checked>
+                <span><b>📝 Grammar &amp; Polish Only</b><small>Keeps your sentences &amp; words intact; subtle grammar/coherence check, 100% AI-free.</small></span>
               </label>
               <label class="ai-option">
-                <input type="radio" name="aiTool" class="ai-tool-radio" value="grammar">
-                <span><b>📝 Grammar &amp; Polish Only</b><small>Fixes spelling &amp; typos only without changing your words or opinions.</small></span>
+                <input type="checkbox" class="ai-tool-checkbox" value="headings" checked>
+                <span><b>📑 Headings, Subheadings &amp; Formatting</b><small>Adds thematic ## headings (no heading on first paragraph) &amp; cleans markdown.</small></span>
               </label>
               <label class="ai-option">
-                <input type="radio" name="aiTool" class="ai-tool-radio" value="factcheck_grammar">
-                <span><b>🔍 Fact Check + Grammar</b><small>Gently checks dates &amp; facts without altering your critique or voice.</small></span>
+                <input type="checkbox" class="ai-tool-checkbox" value="factcheck" checked>
+                <span><b>🔍 Fact Check</b><small>Checks dates, names &amp; claims with Green / Yellow / Red results below.</small></span>
               </label>
               <label class="ai-option">
-                <input type="radio" name="aiTool" class="ai-tool-radio" value="tags_preview">
+                <input type="checkbox" class="ai-tool-checkbox" value="tags_preview" checked>
                 <span><b>🏷️ Generate Tags &amp; Preview</b><small>Extracts 4–6 relevant tags and a 1–2 sentence summary for card previews.</small></span>
               </label>
             </div>
-            <button type="button" class="btn btn-primary ai-run-btn" id="aiRunBtn" style="width:100%;margin-top:10px;">Run AI Assistant</button>
+            <button type="button" class="btn btn-primary ai-run-btn" id="aiRunBtn" style="width:100%;margin-top:10px;">Run Selected AI Tools</button>
             <div id="aiResult" class="ai-result hidden" style="margin-top:12px;"></div>
           </div>
 
@@ -500,19 +501,20 @@
 
     if (aiRunBtn) {
       aiRunBtn.addEventListener('click', async () => {
-        const action = document.querySelector('input[name="aiTool"]:checked')?.value || 'rewrite';
+        const actions = Array.from(document.querySelectorAll('.ai-tool-checkbox:checked')).map(el => el.value);
+        if (!actions.length) return toast('Select at least one AI tool checkbox', 'error');
         const originalText = document.getElementById('eBody').value.trim();
-        if (!originalText) return toast('Write a draft or gist in the editor first', 'error');
+        if (!originalText) return toast('Write a draft in the editor first', 'error');
 
         aiResult.classList.remove('hidden');
-        aiResult.innerHTML = '<div class="ai-loading">Running AI assistant…</div>';
+        aiResult.innerHTML = '<div class="ai-loading">Running selected AI tools…</div>';
         aiRunBtn.disabled = true;
 
         try {
           const r = await api('/api/ai', {
             method: 'POST',
             body: {
-              action,
+              actions,
               body: originalText,
               meta: {
                 title: document.getElementById('eTitle')?.value || post.data.title || '',
@@ -546,12 +548,17 @@
 
           if (res.report) {
             const rep = res.report;
-            html += `<div style="margin-bottom:8px;"><b>Fact Check:</b> ${esc(rep.overall || 'Complete')}`;
-            for (const [key, label] of [['questionable','Questionable'],['unsupported','Unsupported'],['verified','Verified']]) {
+            html += `<div style="margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--border);"><b>Fact Check:</b> ${esc(rep.overall || 'Complete')}`;
+            const fcSections = [
+              ['verified', '🟢 Verified', '#16a34a', 'rgba(22,163,74,0.10)'],
+              ['questionable', '🟡 Needs Context / Questionable', '#ca8a04', 'rgba(202,138,4,0.12)'],
+              ['unsupported', '🔴 Unsupported / Inaccurate', '#dc2626', 'rgba(220,38,38,0.10)']
+            ];
+            for (const [key, label, borderCol, bgCol] of fcSections) {
               const items = rep[key] || [];
               if (!items.length) continue;
-              html += `<h4>${label}</h4>` + items.map(x =>
-                `<div class="claim"><b>${esc(x.claim || '')}</b><br>${esc(x.reason || x.issue || '')}${x.suggested_change ? `<br><span class="small-note">Suggested: ${esc(x.suggested_change)}</span>` : ''}</div>`
+              html += `<h4 style="color:${borderCol};margin:8px 0 4px;">${label} (${items.length})</h4>` + items.map(x =>
+                `<div class="claim" style="border-left:3px solid ${borderCol};background:${bgCol};padding:6px 8px;margin-bottom:6px;border-radius:4px;"><b>${esc(x.claim || '')}</b><br>${esc(x.reason || x.issue || '')}${x.source ? `<br><span class="small-note">Source: ${esc(x.source)}</span>` : ''}${x.suggested_change ? `<br><span class="small-note">Suggested: ${esc(x.suggested_change)}</span>` : ''}</div>`
               ).join('');
             }
             html += `</div>`;
@@ -650,6 +657,20 @@
       scheduleNoteEl.classList.toggle('hidden', !scheduled);
     }
     publishStatusEl.addEventListener('change', updatePublishStatusUI);
+    const schedTomorrowBtn = document.getElementById('eScheduleTomorrow');
+    if (schedTomorrowBtn) {
+      schedTomorrowBtn.addEventListener('click', () => {
+        const d = new Date();
+        d.setDate(d.getDate() + 1);
+        const yyyy = d.getFullYear();
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const dd = String(d.getDate()).padStart(2, '0');
+        publishStatusEl.value = 'scheduled';
+        document.getElementById('eDate').value = `${yyyy}-${mm}-${dd}`;
+        updatePublishStatusUI();
+        toast('Set to publish tomorrow at 10:00 AM IST — click Save changes to confirm', 'success');
+      });
+    }
     updatePublishStatusUI();
 
     document.getElementById('eSave').addEventListener('click', async () => {

@@ -291,7 +291,7 @@ function collectStyleSamples() {
   return samples;
 }
 
-function geminiPromptFor(action, body, meta) {
+function geminiPromptFor(actionOrActions, body, meta) {
   const style = JSON.stringify(writingStyleReport(), null, 2);
   const context = JSON.stringify({
     title: meta.title || '',
@@ -299,125 +299,85 @@ function geminiPromptFor(action, body, meta) {
     category: meta.category || '',
   });
 
+  const actions = Array.isArray(actionOrActions) ? actionOrActions : [actionOrActions];
+  const has = (a) => actions.includes(a);
+
   const base = `You are the private AI writing partner and editor for Last Page (the personal website of O IV / amal.v).
 AUTHOR WRITING STYLE & CORE PHILOSOPHY:
 ${style}
 
 CRITICAL RULES:
-1. Always sound human, authentic, intellectually curious, and reflective. Never sound like generic, sanitized, polite AI prose.
-2. Tone is grounded, conversational, slightly cynical/wry, skeptical of corporate hype, consumerism, and institutional power.
-3. First-person POV ("I", "my", "we").
-4. Never invent facts, sources, or citations. Never change the author's opinions, arguments, or critique.
-5. Return strictly valid JSON. Do not wrap in Markdown fences.
+1. Always sound human, authentic, and completely AI-free. Never sound like generic, sanitized, or formulaic AI prose.
+2. First-person POV ("I", "my", "we").
+3. Never invent facts, sources, or citations. Never change the author's opinions, arguments, or critique.
+4. Return strictly valid JSON. Do not wrap in Markdown fences.
 
 CONTEXT:
 ${context}
 INPUT DRAFT / TEXT:
 ${body}`;
 
-  if (action === 'rewrite') {
-    return `${base}
+  const tasks = [];
+  const jsonFields = [];
 
-TASK: Complete Rewrite in O IV's Distinct Voice and Structure.
-Take the user's gist, rough draft, or detailed writeup and rewrite it into a rich, captivating, publication-ready piece for Last Page.
+  if (has('grammar') || has('headings')) {
+    let textTask = `TEXT EDITING TASKS (produce "rewritten" and "changes"):\n`;
+    if (has('grammar')) {
+      textTask += `- GRAMMAR & POLISH ONLY:
+  * Use the author's exact sentences as they are wherever possible.
+  * Perform subtle grammar, spelling, punctuation, and coherence checks.
+  * You may use slightly better vocabulary in between only as subtle ornaments where it genuinely improves flow, but DO NOT replace all vocabulary with synonyms—it is completely fine and natural if the same words are used multiple times.
+  * Make it look 100% AI-free. Preserve the author's exact voice, cadence, and opinions.\n`;
+    } else {
+      textTask += `- Keep the author's wording and sentences intact.\n`;
+    }
+    if (has('headings')) {
+      textTask += `- TITLE, SUBTITLE, HEADINGS, SUBHEADINGS & FORMATTING:
+  * Suggest a compelling Title Case "title" and a 1-2 sentence "subtitle" capturing the piece's tension.
+  * Add or refine clean thematic markdown headings (## Title Case) and subheadings (### Title Case) where natural, and clean up markdown formatting (paragraphs, emphasis, lists).
+  * ABSOLUTE RULE: DO NOT put any heading above the first paragraph (the opening intro hook). Headings start ONLY from the second section onward.\n`;
+      jsonFields.push(`  "title": "Suggested Title Case Title"`, `  "subtitle": "1-2 sentence subtitle capturing the tension"`);
+    } else {
+      textTask += `- Preserve existing headings and formatting.\n`;
+    }
+    tasks.push(textTask);
+    jsonFields.push(`  "rewritten": "...the edited markdown text..."`, `  "changes": ["concise bullet of each subtle grammar/heading/formatting change"]`);
+  }
 
-MANDATORY STRUCTURAL RULES:
-1. OPENING HOOK (PARAGRAPH 1):
-   - You MUST plunge directly into the narrative with the first paragraph.
-   - ABSOLUTE RULE: DO NOT put any title, heading, or label above the opening paragraph.
-   - Start with a personal memory, sharp concrete observation, or central tension (e.g. "I still remember...", "I sometimes find myself sitting and wondering...", "I have never understood...").
-2. SUBSEQUENT SECTIONS WITH HEADINGS:
-   - Headings start ONLY from the second section onward.
-   - Use 2 to 4 evocative thematic headings in Title Case: "## Heading Name".
-   - Under each heading, develop the reasoning with nuance, fair concessions ("I understand that...", "There is nothing wrong with..."), and critical counter-arguments.
-3. CLOSING SECTION:
-   - End with a thought-provoking, open reflection or poignant takeaway. NEVER write "In conclusion" or a bland summary.
-4. METADATA:
-   - "title": Thoughtful, compelling Title Case title matching O IV's style.
-   - "subtitle": 1-2 sentence subtitle capturing the tension.
-   - "tags": Array of 4 to 6 relevant tags.
-   - "preview": 1-2 sentence engaging summary (under 160 characters) suitable for article card previews and RSS.
-   - "category": Recommended category (e.g. Technology, Philosophy, Media, Politics, Life, Culture).
+  if (has('factcheck') || has('factcheck_grammar')) {
+    tasks.push(`FACT CHECK TASK (produce "report"):
+- Verify factual claims (dates, names, statistics, quotes, historical events, timelines) using Google Search grounding.
+- DO NOT alter the author's opinions, critique, or voice.
+- Categorize checked claims into:
+  * "verified": factually accurate claims (green)
+  * "questionable": claims needing context, minor nuance, or partially accurate (yellow)
+  * "unsupported": factually inaccurate, false, or unverified claims (red)`);
+    jsonFields.push(`  "report": {
+    "overall": "Brief 1-sentence summary of fact check",
+    "verified": [{"claim": "...", "reason": "...", "source": "..."}],
+    "questionable": [{"claim": "...", "reason": "...", "suggested_change": "..."}],
+    "unsupported": [{"claim": "...", "reason": "...", "suggested_change": "..."}]
+  }`);
+  }
 
-Return JSON:
+  if (has('tags_preview')) {
+    tasks.push(`TAGS & PREVIEW TASK (produce "tags" and "preview"):
+- "tags": Array of 4 to 6 relevant tags matching the piece.
+- "preview": 1-2 sentence engaging summary (under 160 characters) for article card previews and RSS.`);
+    jsonFields.push(`  "tags": ["Tag1", "Tag2", "Tag3", "Tag4"]`, `  "preview": "Concise 1-2 sentence preview text."`);
+  }
+
+  jsonFields.push(`  "notes": "Brief 1-sentence summary of what was done"`);
+
+  return `${base}
+
+SELECTED TASKS:
+${tasks.join('\n\n')}
+
+Return strictly valid JSON with these fields:
 {
-  "rewritten": "...markdown starting with hook (NO heading on first paragraph) then ## headings...",
-  "title": "Title in Author Voice",
-  "subtitle": "Subtitle capturing the tension",
-  "tags": ["Tag1", "Tag2", "Tag3", "Tag4"],
-  "preview": "Concise 1-2 sentence preview text for cards.",
-  "category": "Technology",
-  "notes": "Brief summary of voice and structure choices"
+${jsonFields.join(',\n')}
 }`;
-  }
-
-  if (action === 'grammar') {
-    return `${base}
-
-TASK: Grammar, Spelling, and Clarity Polish ONLY.
-- Correct spelling, grammar, punctuation, and typographical errors.
-- STRICT RULE: Do not paraphrase. Do not rewrite sentences. Do not alter the author's vocabulary, cadence, tone, opinions, or meaning.
-- Preserve existing headings, formatting, and line breaks exactly.
-Return JSON:
-{
-  "rewritten": "...corrected text...",
-  "changes": ["summary of grammar fixes"],
-  "notes": "Grammar and spelling polished while keeping your exact words and voice intact."
-}`;
-  }
-
-  if (action === 'factcheck_grammar' || action === 'factcheck') {
-    return `${base}
-
-TASK: Fact Check + Grammar Polish.
-- Verify factual claims (dates, names, statistics, quotes, historical claims, event timelines) using Google Search grounding.
-- CRITICAL RULE: DO NOT aggressively or rigidly change the author's critique, arguments, or opinion. Never sanitize or tone down the author's voice.
-- Only correct claims that are materially inaccurate or mistaken, while polishing grammar and awkward phrasing.
-- Generate tags and preview text as well.
-Return JSON:
-{
-  "report": {
-    "overall": "Brief summary of fact check and grammar review",
-    "verified": [{"claim": "...", "source": "..."}],
-    "questionable": [{"claim": "...", "issue": "...", "suggested_change": "..."}],
-    "unsupported": [{"claim": "...", "issue": "..."}]
-  },
-  "rewritten": "...fact-checked and grammar-polished markdown...",
-  "tags": ["Tag1", "Tag2", "Tag3"],
-  "preview": "Optional preview text",
-  "notes": "Factual claims checked gently; your core argument and opinions remain untouched."
-}`;
-  }
-
-  if (action === 'tags_preview') {
-    return `${base}
-
-TASK: Generate Tags & Preview Text.
-- Extract 4 to 6 specific, high-relevance tags (topics, people, themes, works).
-- Write a 1-2 sentence preview text (under 160 characters) that hooks the reader on article cards.
-Return JSON:
-{
-  "tags": ["Tag1", "Tag2", "Tag3", "Tag4"],
-  "preview": "Concise card preview summary",
-  "category": "Suggested category"
-}`;
-  }
-
-  if (action === 'expand') {
-    return `${base}
-TASK: Expand this draft only where an idea is underdeveloped. Continue in the same writing voice and reasoning pattern.
-Return JSON:
-{"rewritten":"...","added":["what was expanded"],"notes":"..."}`;
-  }
-
-  if (action === 'format') {
-    return `${base}
-TASK: Improve formatting with headings only from section 2 onward (NO heading for paragraph 1).
-Return JSON:
-{"rewritten":"...","changes":["formatting changes"],"notes":"..."}`;
-  }
-
-  return `${base}\nReturn JSON: {"rewritten":"${body.replace(/"/g,'\\\"')}","notes":"No action"}`;
 }
 
 async function callGemini(action, body, meta) {
@@ -670,13 +630,14 @@ route('GET', '/api/ai/status', async (req, res) => {
   const cfg = getGeminiConfig(); sendJson(res, 200, { configured: !!cfg.key, model: cfg.model, style: writingStyleReport() });
 });
 route('POST', '/api/ai', async (req, res, params, body) => {
-  const allowed = new Set(['rewrite', 'grammar', 'factcheck_grammar', 'factcheck', 'tags_preview', 'expand', 'format']);
-  if (!allowed.has(body.action)) return sendJson(res, 400, { error: 'Unknown AI action' });
+  const allowed = new Set(['grammar', 'headings', 'factcheck', 'factcheck_grammar', 'tags_preview']);
+  const actions = Array.isArray(body.actions) ? body.actions.filter(a => allowed.has(a)) : (allowed.has(body.action) ? [body.action] : []);
+  if (!actions.length) return sendJson(res, 400, { error: 'Select at least one AI action' });
   const text = String(body.body || '').trim();
   if (!text) return sendJson(res, 400, { error: 'Write something first.' });
   try {
-    const result = await callGemini(body.action, text, body.meta || {});
-    sendJson(res, 200, { ok: true, action: body.action, result });
+    const result = await callGemini(actions, text, body.meta || {});
+    sendJson(res, 200, { ok: true, actions, result });
   } catch (e) {
     sendJson(res, 502, { error: e.message });
   }

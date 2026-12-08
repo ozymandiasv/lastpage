@@ -28,6 +28,7 @@ const crypto = require('crypto');
 })();
 const { execFile } = require('child_process');
 const os = require('os');
+const sharp = require('sharp');
 const { URL } = require('url');
 
 const { parseFrontmatter, stringifyFrontmatter } = require('../scripts/lib/frontmatter');

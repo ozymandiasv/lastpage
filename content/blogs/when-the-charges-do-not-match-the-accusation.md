@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When the Charges Do Not Match the Accusation"
 subtitle: "How a missed statutory deadline in a terror case reveals more about the system than about the accused."
 category: "Politics"
-cover: "/assets/uploads/1790385996483-image.avif"
+cover: "/assets/uploads/1790385996483-image.webp"
 tags:
   - National Investigation Agency
   - UAPA

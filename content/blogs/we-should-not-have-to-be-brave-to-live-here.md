@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "We Should Not Have to Be Brave to Live Here"
 subtitle: "A response to the Jamui incident, and what a functioning state actually owes an ordinary citizen."
 category: "Life"
-cover: "/assets/uploads/1790126797321-image.avif"
+cover: "/assets/uploads/1790126797321-image.webp"
 tags:
   - Safety
   - Society

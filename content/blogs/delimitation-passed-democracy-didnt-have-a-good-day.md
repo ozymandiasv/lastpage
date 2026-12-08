@@ -13,7 +13,7 @@ tags:
 title: "Delimitation Passed. Democracy Didn't Have a Good Day"
 subtitle: "A bill may pass with a huge majority, but the process, the political bargains and the questions left unanswered still matter."
 category: "Politics"
-cover: "/assets/uploads/1796134179919-Watercolour_Indian_Parliament_Building.avif"
+cover: "/assets/uploads/1796134179919-Watercolour_Indian_Parliament_Building.webp"
 preview: "A constitutional amendment of this scale passed through Parliament, but numbers alone don't equal consensus. Democracy had a rough day."
 ---
 

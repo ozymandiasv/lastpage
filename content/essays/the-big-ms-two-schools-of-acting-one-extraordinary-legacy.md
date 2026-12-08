@@ -12,7 +12,7 @@ tags:
 title: "The Big Ms: Two Schools of Acting, One Extraordinary Legacy"
 subtitle: "For half a century, Malayalam cinema has given us two giants who have not only shaped our cinema but have become part of our lives. Mammootty and Mohanlal, two different approaches to acting, two extraordinary careers, and perhaps the greatest rivalry that never needed to become a rivalry."
 category: "Media"
-cover: "/assets/uploads/1795592437643-Watercolour_Friendship_of_the_Big_Ms.avif"
+cover: "/assets/uploads/1795592437643-Watercolour_Friendship_of_the_Big_Ms.webp"
 preview: "For five decades, Malayalis have debated Mammootty versus Mohanlal. They aren't just rival stars; they represent two distinct schools of acting."
 ---
 

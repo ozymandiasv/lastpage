@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When the Opposition Takes to the Streets"
 subtitle: "The protests over the Election Commission are becoming a much larger question about trust in Indian democracy."
 category: "Politics"
-cover: "/assets/uploads/1791387523977-image.avif"
+cover: "/assets/uploads/1791387523977-image.webp"
 tags:
   - Indian Politics
   - Election Commission

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The First Stone"
 subtitle: "I no longer know what I believe about God, but the words of Jesus still make me stop and think."
 category: "Philosophy"
-cover: "/assets/uploads/1792561606820-image.avif"
+cover: "/assets/uploads/1792561606820-image.webp"
 tags:
   - Agnosticism
   - The Chosen

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Most Comfortable Language in the World Is War"
 subtitle: "How strikes become \"successful\" and retaliation becomes \"necessary\" while the human cost gets left out of the sentence."
 category: "Politics"
-cover: "/assets/uploads/1789969738739-image.avif"
+cover: "/assets/uploads/1789969738739-image.webp"
 tags:
   - Geopolitics
   - War and Conflict

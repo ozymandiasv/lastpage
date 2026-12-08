@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Are We Watching Marx's Gravediggers Arrive?"
 subtitle: "Automation, monopolies, artificial intelligence and the contradictions Marx believed capitalism could never escape."
 category: "Philosophy"
-cover: "/assets/uploads/1794450151843-Watercolour_Dawn_Over_an_Industrial_City.avif"
+cover: "/assets/uploads/1794450151843-Watercolour_Dawn_Over_an_Industrial_City.webp"
 tags:
   - Marxism
   - Capitalism

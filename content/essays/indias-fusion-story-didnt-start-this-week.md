@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "India's Fusion Story Didn't Start This Week"
 subtitle: "On ADITYA, SST-1, and the decades of quiet groundwork behind a headline about artificial suns."
 category: "Technology"
-cover: "/assets/uploads/1789476347794-image.avif"
+cover: "/assets/uploads/1789476347794-image.webp"
 tags:
   - India
   - Nuclear Fusion

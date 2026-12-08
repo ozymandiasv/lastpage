@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Reservation Was Never About Poverty"
 subtitle: "Why caste still shapes opportunity, representation and the debate over reservation in modern India."
 category: "Culture"
-cover: "/assets/uploads/1790597602052-3.avif"
+cover: "/assets/uploads/1790597602052-3.webp"
 tags:
   - Caste
   - Reservation

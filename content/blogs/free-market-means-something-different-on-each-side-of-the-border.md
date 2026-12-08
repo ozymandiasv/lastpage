@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Free Market Means Something Different on Each Side of the Border"
 subtitle: "How Congress just handed Trump a tariff weapon that exposes America's own double standard on Russia."
 category: "Politics"
-cover: "/assets/uploads/1789811475224-image.avif"
+cover: "/assets/uploads/1789811475224-image.webp"
 tags:
   - Donald Trump
   - India-US Trade

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Welcome to the Zeptoverse: How Small Can Reality Get?"
 subtitle: "From particles a trillionth of a billionth of a metre across to the mysteries of dark matter and the origins of our universe."
 category: "Science"
-cover: "/assets/uploads/1794199756033-n.avif"
+cover: "/assets/uploads/1794199756033-n.webp"
 tags:
   - Physics
   - CERN

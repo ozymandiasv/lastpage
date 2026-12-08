@@ -13,7 +13,7 @@ tags:
 title: "Two Men, Two Very Different Legacies"
 subtitle: "Warren Buffett gave away billions while arguing that the rich should pay more tax. Michael Caine gave us decades of extraordinary performances, even if his politics often left me scratching my head."
 category: "Media"
-cover: "/assets/uploads/1796174357349-Watercolour_Portrait_of_Two_Dignified_Gentlemen.avif"
+cover: "/assets/uploads/1796174357349-Watercolour_Portrait_of_Two_Dignified_Gentlemen.webp"
 preview: "I hate billionaires and I detested Michael Caine's politics, but both men leave behind complex legacies that deserve an honest accounting."
 ---
 

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Beautiful Ugly: A Brilliant Premise Buried Under a Terrible Ending"
 subtitle: "An atmospheric mystery that kept me turning pages, only to leave me wondering what the author was doing with her own story."
 category: "Literature"
-cover: "/assets/uploads/1792141487715-image.avif"
+cover: "/assets/uploads/1792141487715-image.webp"
 reviewType: "Book"
 rating: 6.5
 tags:

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Lost: The Mystery Was Never Just the Island"
 subtitle: "From a plane crash and a fight for survival to one of television’s most ambitious explorations of fate, faith, and human nature."
 category: "Media"
-cover: "/assets/uploads/1791563498287-image.avif"
+cover: "/assets/uploads/1791563498287-image.webp"
 reviewType: "TV Series"
 rating: 9
 tags:

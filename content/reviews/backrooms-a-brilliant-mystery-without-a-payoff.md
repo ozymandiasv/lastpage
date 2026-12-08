@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Backrooms: A Brilliant Mystery Without a Payoff"
 subtitle: "An unsettling concept, brilliant suspense, and a conclusion that left me wondering what the journey was all about."
 category: "Media"
-cover: "/assets/uploads/1791787338009-image.avif"
+cover: "/assets/uploads/1791787338009-image.webp"
 reviewType: "Movie"
 rating: 7
 tags:

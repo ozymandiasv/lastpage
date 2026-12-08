@@ -27,6 +27,7 @@ const crypto = require('crypto');
   } catch (_) {}
 })();
 const { execFile } = require('child_process');
+const os = require('os');
 const { URL } = require('url');
 
 const { parseFrontmatter, stringifyFrontmatter } = require('../scripts/lib/frontmatter');
@@ -747,6 +748,48 @@ route('GET', '/api/media', async (req, res) => {
   sendJson(res, 200, files);
 });
 const IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.tiff', '.webp', '.avif']);
+const AVIFDEC_BIN = path.join(ROOT, '.runtime', 'avif', 'usr', 'bin', 'avifdec');
+const AVIFDEC_LIBS = path.join(ROOT, '.runtime', 'avif', 'usr', 'lib', 'x86_64-linux-gnu');
+
+function runImageTool(command, args, options = {}) {
+  return new Promise((resolve, reject) => {
+    execFile(command, args, { timeout: 120000, maxBuffer: 8 * 1024 * 1024, ...options }, (error, stdout, stderr) => {
+      if (error) {
+        error.toolOutput = stderr || stdout || '';
+        reject(error);
+      } else resolve({ stdout, stderr });
+    });
+  });
+}
+
+async function normalizeImageToWebp(inputBuffer, inputExt) {
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'last-page-image-'));
+  const inputPath = path.join(tempDir, `source${inputExt}`);
+  const decodedPath = path.join(tempDir, 'decoded.png');
+  const outputPath = path.join(tempDir, 'normalized.webp');
+  fs.writeFileSync(inputPath, inputBuffer);
+  try {
+    let rasterPath = inputPath;
+    if (inputExt === '.avif') {
+      const env = {
+        ...process.env,
+        LD_LIBRARY_PATH: [AVIFDEC_LIBS, process.env.LD_LIBRARY_PATH].filter(Boolean).join(':'),
+      };
+      await runImageTool(AVIFDEC_BIN, ['--no-strict', inputPath, decodedPath], { env });
+      rasterPath = decodedPath;
+    }
+    await runImageTool('ffmpeg', [
+      '-hide_banner', '-loglevel', 'error', '-y', '-i', rasterPath,
+      '-map', '0:v:0', '-c:v', 'libwebp', '-quality', '90', '-compression_level', '6',
+      '-f', 'webp', outputPath,
+    ]);
+    const output = fs.readFileSync(outputPath);
+    if (!output.length) throw new Error('The image converter returned an empty file.');
+    return output;
+  } finally {
+    fs.rmSync(tempDir, { recursive: true, force: true });
+  }
+}
 
 route('POST', '/api/media', async (req, res, params, body) => {
   if (!body.name || !body.data) return sendJson(res, 400, { error: 'Missing file data' });
@@ -754,10 +797,17 @@ route('POST', '/api/media', async (req, res, params, body) => {
   const inputBuffer = Buffer.from(base64, 'base64');
   const origExt = path.extname(body.name).toLowerCase();
   const baseName = path.basename(body.name, origExt).replace(/[^\w.\-]/g, '_');
-  const outExt = IMAGE_EXTS.has(origExt) ? origExt : (origExt || '.bin');
-  const safeName = `${Date.now()}-${baseName}${outExt}`;
-  fs.writeFileSync(path.join(UPLOADS_DIR, safeName), inputBuffer);
-  sendJson(res, 200, { ok: true, url: `/assets/uploads/${safeName}`, converted: false });
+  const converted = IMAGE_EXTS.has(origExt);
+  try {
+    const outputBuffer = converted ? await normalizeImageToWebp(inputBuffer, origExt) : inputBuffer;
+    const outputExt = converted ? '.webp' : (origExt || '.bin');
+    const safeName = `${Date.now()}-${baseName}${outputExt}`;
+    fs.writeFileSync(path.join(UPLOADS_DIR, safeName), outputBuffer);
+    sendJson(res, 200, { ok: true, url: `/assets/uploads/${safeName}`, converted });
+  } catch (error) {
+    console.error('[media] image normalization failed:', error.message, error.toolOutput || '');
+    sendJson(res, 500, { error: 'Could not normalize this image. Try exporting it as PNG, JPEG, or WebP.' });
+  }
 });
 route('DELETE', '/api/media/:name', async (req, res, params) => {
   const fp = path.join(UPLOADS_DIR, params.name);

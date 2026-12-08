@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Poverty Is Not Just Multiplication"
 subtitle: "When we reduce poverty to the number of children poor people have, we stop asking why poverty exists in the first place."
 category: "Culture"
-cover: "/assets/uploads/1795695006258-Two_Roads__Two_Realities.avif"
+cover: "/assets/uploads/1795695006258-Two_Roads__Two_Realities.webp"
 tags:
   - Poverty
   - Economic Inequality

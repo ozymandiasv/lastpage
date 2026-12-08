@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "They Traded Ownership for Convenience"
 subtitle: "The internet didn’t just change how we consume media. Somewhere along the way, it convinced us to stop owning it."
 category: "Culture"
-cover: "/assets/uploads/1793691784402-wqw.avif"
+cover: "/assets/uploads/1793691784402-wqw.webp"
 tags:
   - Subscription Economy
   - Digital Ownership

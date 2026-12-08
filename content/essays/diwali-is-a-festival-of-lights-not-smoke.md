@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Diwali Is a Festival of Lights, Not Smoke"
 subtitle: "On tradition, fireworks, and the price we pay for a few moments of celebration."
 category: "Culture"
-cover: "/assets/uploads/1794189251735-df.avif"
+cover: "/assets/uploads/1794189251735-df.webp"
 tags:
   - Diwali
   - Air Pollution

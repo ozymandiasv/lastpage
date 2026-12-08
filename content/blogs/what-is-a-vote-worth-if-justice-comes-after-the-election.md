@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "What Is a Vote Worth If Justice Comes After the Election?"
 subtitle: "One line from the Chief Justice, and why it misses what a vote actually means to the person casting it."
 category: "Politics"
-cover: "/assets/uploads/1790747176681-image.avif"
+cover: "/assets/uploads/1790747176681-image.webp"
 tags:
   - Supreme Court of India
   - Electoral Rolls

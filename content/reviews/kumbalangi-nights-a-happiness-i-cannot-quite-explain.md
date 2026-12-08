@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Kumbalangi Nights: A Happiness I Cannot Quite Explain"
 subtitle: "Some films entertain you. Some stay with you. And then there are films that leave you smiling long after the credits roll."
 category: "Media"
-cover: "/assets/uploads/1794548222586-Watercolour_Backwater_Cottage_Retreat.avif"
+cover: "/assets/uploads/1794548222586-Watercolour_Backwater_Cottage_Retreat.webp"
 reviewType: "Movie"
 rating: 10
 tags:

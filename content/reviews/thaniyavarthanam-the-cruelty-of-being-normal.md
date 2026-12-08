@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Thaniyavarthanam: The Cruelty of Being Normal"
 subtitle: "Perhaps the greatest Malayalam film ever made, and a story about how society can destroy a perfectly ordinary man."
 category: "Media"
-cover: "/assets/uploads/1794548379007-Nostalgic_Watercolour_Portrait_in_Sunlight.avif"
+cover: "/assets/uploads/1794548379007-Nostalgic_Watercolour_Portrait_in_Sunlight.webp"
 reviewType: "Movie"
 rating: 10
 tags:

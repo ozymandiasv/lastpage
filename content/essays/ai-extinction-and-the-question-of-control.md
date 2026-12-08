@@ -5,7 +5,7 @@ date: "2026-09-13"
 title: "AI, Extinction and the Question of Control"
 subtitle: "Humanity has always imagined its own extinction; but Artificial Intelligence is an unusual version of fear, a version of ourselves."
 category: "Technology"
-cover: "/assets/uploads/1789395441838-image.avif"
+cover: "/assets/uploads/1789395441838-image.webp"
 publishStatus: "published"
 tags:
   - Artificial Intelligence

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Little Man Does It Again"
 subtitle: "Age may have changed the game, but somehow it hasn’t changed Messi’s magic."
 category: "Sports"
-cover: "/assets/uploads/1790679325928-Unknown.avif"
+cover: "/assets/uploads/1790679325928-Unknown.webp"
 tags:
   - Lionel Messi
   - Football

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "60 Goals in a Season, and It Wasn't Even Enough to Win the Argument"
 subtitle: "What the Ronaldo-Messi era did to how we measure greatness, as Ronaldo retires from international football."
 category: "Sports"
-cover: "/assets/uploads/1790864627049-image.avif"
+cover: "/assets/uploads/1790864627049-image.webp"
 tags:
   - Cristiano Ronaldo
   - Lionel Messi

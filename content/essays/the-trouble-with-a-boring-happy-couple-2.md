@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Trouble With a Boring, Happy Couple"
 subtitle: "From American sitcoms to Indian soaps, entertainment shapes our sense of normal more than our actions."
 category: "Culture"
-cover: "/assets/uploads/1789635182294-image.avif"
+cover: "/assets/uploads/1789635182294-image.webp"
 tags:
   - Relationships
   - Television

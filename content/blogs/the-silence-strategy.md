@@ -5,7 +5,7 @@ date: "2026-09-14"
 title: "The Silence Strategy"
 subtitle: "Two incidents, one week apart, show how accountability in India is quietly being opted out of."
 category: "Politics"
-cover: "/assets/uploads/1789395543688-image1.avif"
+cover: "/assets/uploads/1789395543688-image1.webp"
 tags:
   - Press Freedom
   - Journalism

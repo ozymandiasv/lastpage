@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Democracy, Meritocracy and the Need for an Accountable Government"
 subtitle: "What if democracy needs another institution, one that doesn't govern us or contest elections, but constantly reminds us what our elected representatives promised and what they actually delivered?"
 category: "Politics"
-cover: "/assets/uploads/1796622259247-Parliament_Promises_Under_Review.avif"
+cover: "/assets/uploads/1796622259247-Parliament_Promises_Under_Review.webp"
 tags:
   - Democracy
   - Epistocracy

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Drishyam 3: When the Thrill Starts Repeating Itself"
 subtitle: "Unpredictability made Drishyam special, but repeating the same trick can only work for so long."
 category: "Media"
-cover: "/assets/uploads/1791019080574-image.avif"
+cover: "/assets/uploads/1791019080574-image.webp"
 reviewType: "Movie"
 rating: 6
 tags:

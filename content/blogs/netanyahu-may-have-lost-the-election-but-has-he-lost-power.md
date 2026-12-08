@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Netanyahu May Have Lost the Election, But Has He Lost Power?"
 subtitle: "Israel’s election has left Netanyahu struggling to secure a parliamentary majority. But the growing influence of Arab parties and the possibility of an Eisenkot-led government have made the political outcome far more complicated."
 category: "Politics"
-cover: "/assets/uploads/1793338070623-11image.avif"
+cover: "/assets/uploads/1793338070623-11image.webp"
 tags:
   - Benjamin Netanyahu
   - Gadi Eisenkot

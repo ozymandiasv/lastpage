@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Energy War Nobody's Talking About"
 subtitle: "Fission got us here, but fusion is the technology that could decide who leads the next century."
 category: "Science"
-cover: "/assets/uploads/1789521660630-image.avif"
+cover: "/assets/uploads/1789521660630-image.webp"
 tags:
   - Energy
   - Fusion

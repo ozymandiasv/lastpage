@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Man Who Made Football Look Natural"
 subtitle: "Some players mastered football. Messi somehow made it look as though football was simply meant for him."
 category: "Sports"
-cover: "/assets/uploads/1791356056594-image.avif"
+cover: "/assets/uploads/1791356056594-image.webp"
 tags:
   - Lionel Messi
   - Football

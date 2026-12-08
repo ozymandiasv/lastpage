@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Prometheus: A Rebel, a Trickster and the Gift of Fire"
 subtitle: "How a character I discovered through Frankenstein became a symbol of everything I admire about curiosity, knowledge and defiance."
 category: "Literature"
-cover: "/assets/uploads/1795265498360-Torchbearer_Above_the_Storm.avif"
+cover: "/assets/uploads/1795265498360-Torchbearer_Above_the_Storm.webp"
 tags:
   - Greek Mythology
   - Prometheus

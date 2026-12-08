@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Who Actually Discovered Gravity?"
 subtitle: "From Aristotle to Newton to Einstein, the story of how humanity slowly figured out why things fall."
 category: "Science"
-cover: "/assets/uploads/1793693627977-gravity.avif"
+cover: "/assets/uploads/1793693627977-gravity.webp"
 tags:
   - Physics
   - History of Science

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When Students Refuse to Stay Silent"
 subtitle: "Why a student movement for safety deserves answers, and why outsiders shouldn't become the convenient explanation."
 category: "Politics"
-cover: "/assets/uploads/1790594821480-2.avif"
+cover: "/assets/uploads/1790594821480-2.webp"
 tags:
   - Student Protests
   - Lovely Professional University

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Well, Well, Well. America Has Made a Choice"
 subtitle: "The 2026 midterms, a Democratic comeback, and a reminder that even the most powerful presidents need voters."
 category: "Politics"
-cover: "/assets/uploads/1793810161888-ww.avif"
+cover: "/assets/uploads/1793810161888-ww.webp"
 tags:
   - US Politics
   - 2026 Midterms

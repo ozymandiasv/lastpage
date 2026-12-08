@@ -13,7 +13,7 @@ title: "The Illusion of the Iron Fist"
 subtitle: "Why authoritarian shortcuts fail, and where India's real economic leverage actually lies."
 preview: "We often champion China's autocratic growth while ignoring the failures of central planning. Real economic leverage lies in institutions, not strongmen."
 category: "Politics"
-cover: "/assets/uploads/1795396129381-Rainy_Chengdu_Street_in_Watercolour.avif"
+cover: "/assets/uploads/1795396129381-Rainy_Chengdu_Street_in_Watercolour.webp"
 ---
 
 I was scrolling through Reddit yesterday when I came across an argument that has become increasingly common in discussions about developing economies: if a country genuinely wants to develop, it should abandon the complications of democracy and simply follow China's model. And honestly, I find this argument rather amusing. People look at China's high-speed railways, enormous infrastructure projects and modern cities and conclude that authoritarianism must be the secret ingredient. Apparently, all we need is one powerful leader who can make decisions without having to answer questions. But what about the countless authoritarian governments across Latin America and Sub-Saharan Africa that centralised power, silenced opposition and still managed to deliver decades of stagnation? Strongmen aren't particularly difficult to find. Competent institutions are. The problem with this argument is that it confuses the ability to make decisions quickly with the ability to make the right decisions. Democracy can be slow, frustrating and unnecessarily complicated, but removing public accountability doesn't automatically make a government competent. It simply makes it harder to question when it gets things wrong.

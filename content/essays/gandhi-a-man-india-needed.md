@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Gandhi: A Man India Needed"
 subtitle: "To understand a historical figure is to see both what he gave us and where he was wrong."
 category: "Politics"
-cover: "/assets/uploads/1790917096006-image.avif"
+cover: "/assets/uploads/1790917096006-image.webp"
 tags:
   - Gandhi
   - India

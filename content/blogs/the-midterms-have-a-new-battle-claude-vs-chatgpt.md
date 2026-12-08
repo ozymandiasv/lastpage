@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Midterms Have a New Battle: Claude vs ChatGPT"
 subtitle: "Behind America’s political campaigns, two AI philosophies are fighting for influence. One wants stronger safeguards, the other fears that regulation could slow the future. And ordinary people are caught between them."
 category: "Technology"
-cover: "/assets/uploads/1793338442214-imaged.avif"
+cover: "/assets/uploads/1793338442214-imaged.webp"
 tags:
   - Artificial Intelligence
   - AI Regulation

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Strongest Uchiha Was Never Madara"
 subtitle: "If Obito Uchiha had kept both his eyes, Naruto might have accidentally created the most broken character in the entire series"
 category: "Media"
-cover: "/assets/uploads/1791512326731-image.avif"
+cover: "/assets/uploads/1791512326731-image.webp"
 tags:
   - Naruto
   - Obito Uchiha

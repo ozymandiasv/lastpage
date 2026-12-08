@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Good Lord, How Divided Are We?"
 subtitle: "From wealth and professional status to religion and caste, we seem to have found yet another way to divide ourselves, even when it comes to something as personal as choosing a life partner."
 category: "Philosophy"
-cover: "/assets/uploads/1795505459287-Lavish_Indian_Wedding_Under_Fireworks.avif"
+cover: "/assets/uploads/1795505459287-Lavish_Indian_Wedding_Under_Fireworks.webp"
 tags:
   - Classism
   - Caste

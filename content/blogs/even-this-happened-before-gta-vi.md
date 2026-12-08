@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Even This Happened Before GTA VI"
 subtitle: "After thirteen years, Rockstar has finally given us something to talk about. Now, can we please move on to RDR3?"
 category: "Media"
-cover: "/assets/uploads/1795264568374-an-extended-look.0ijbsha5fo1te.avif"
+cover: "/assets/uploads/1795264568374-an-extended-look.0ijbsha5fo1te.webp"
 tags:
   - GTA VI
   - Red Dead Redemption 2

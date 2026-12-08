@@ -12,7 +12,7 @@ tags:
 title: "When Did We Start Confusing Revenge With Justice?"
 subtitle: "When someone commits a crime, does that give the rest of us the right to commit another one? Our frustration with the system cannot become an excuse to abandon the very principles that make us a civilised society."
 category: "Culture"
-cover: "/assets/uploads/1796399009104-Tense_Struggle_at_the_Train_Window.avif"
+cover: "/assets/uploads/1796399009104-Tense_Struggle_at_the_Train_Window.webp"
 preview: "A viral video of a thief dragged from a moving train left me wondering: when did we start confusing mob cruelty with actual justice?"
 ---
 

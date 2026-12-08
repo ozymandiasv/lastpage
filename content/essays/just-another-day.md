@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Just Another Day"
 subtitle: "Somewhere along the way, birthdays stopped feeling special."
 category: "Life"
-cover: "/assets/uploads/1793968712048-sss.avif"
+cover: "/assets/uploads/1793968712048-sss.webp"
 tags:
   - birthdays
   - exhaustion

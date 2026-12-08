@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Election Cannot Belong to the Election Commission"
 subtitle: "When the people’s right to vote becomes dependent on an institution that refuses to explain its own decisions, democracy itself begins to lose its meaning."
 category: "Politics"
-cover: "/assets/uploads/1791258897717-image.avif"
+cover: "/assets/uploads/1791258897717-image.webp"
 tags:
   - Election Commission
   - Supreme Court

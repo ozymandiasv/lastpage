@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Culture Was Never Meant to Stay Pure"
 subtitle: "On Halloween, cultural identity, and our rather selective understanding of tradition."
 category: "Culture"
-cover: "/assets/uploads/1793965931260-123.avif"
+cover: "/assets/uploads/1793965931260-123.webp"
 tags:
   - Culture
   - Globalization

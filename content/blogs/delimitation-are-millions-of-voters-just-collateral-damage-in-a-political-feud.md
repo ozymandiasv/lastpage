@@ -13,7 +13,7 @@ tags:
 title: "Delimitation: Are Millions of Voters Just Collateral Damage in a Political Feud?"
 subtitle: "Congress may have failed its allies, but when regional parties turn a question of national representation into a matter of personal and political grievances, it is ordinary citizens who are left paying the price."
 category: "Politics"
-cover: "/assets/uploads/1796261244231-Indian_Parliament_Debate_in_Watercolour.avif"
+cover: "/assets/uploads/1796261244231-Indian_Parliament_Debate_in_Watercolour.webp"
 preview: "Are millions of voters just collateral damage in a high-stakes political feud over delimitation? Let's talk about the real cost of political bargaining."
 ---
 

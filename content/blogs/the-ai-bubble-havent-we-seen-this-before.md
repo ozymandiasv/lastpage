@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The AI Bubble: Haven't We Seen This Before?"
 subtitle: "Market crashes, technological revolutions and why the recent sell-off doesn't necessarily mean AI is going anywhere."
 category: "Technology"
-cover: "/assets/uploads/1794415650421-Watercolour_Market_in_Transition.avif"
+cover: "/assets/uploads/1794415650421-Watercolour_Market_in_Transition.webp"
 tags:
   - Artificial Intelligence
   - Market Corrections

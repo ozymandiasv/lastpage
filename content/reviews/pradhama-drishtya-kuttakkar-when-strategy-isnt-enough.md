@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Pradhama Drishtya Kuttakkar: When Strategy Isn’t Enough"
 subtitle: "An engaging Malayalam crime thriller that tries to outsmart its audience but occasionally forgets to outsmart its own plot holes."
 category: "Media"
-cover: "/assets/uploads/1791958937189-image.avif"
+cover: "/assets/uploads/1791958937189-image.webp"
 reviewType: "Movie"
 rating: 7
 tags:

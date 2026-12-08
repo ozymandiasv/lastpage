@@ -12,7 +12,7 @@ tags:
 title: "Did We Fail as Humanity?"
 subtitle: "Sometimes a trivial argument reveals something far more disturbing about the world we have built."
 category: "Philosophy"
-cover: "/assets/uploads/1795417042595-Nighttime_Street_Confrontation_in_India.avif"
+cover: "/assets/uploads/1795417042595-Nighttime_Street_Confrontation_in_India.webp"
 preview: "A trivial fight on the street made me wonder: have we built a world where everyone is so exhausted that we've forgotten how to live together?"
 ---
 

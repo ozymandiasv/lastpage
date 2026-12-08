@@ -453,7 +453,7 @@
       });
     }
 
-    // Cover uploads are stored in their original format; use AVIF externally when desired.
+    // Image uploads are normalized to WebP by the server before use.
     const coverFileInput = document.getElementById('eCoverFile');
     if (coverFileInput) {
       coverFileInput.addEventListener('change', async () => {

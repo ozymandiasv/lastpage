@@ -13,7 +13,7 @@ tags:
 title: "Gerrymandering: You Don't Have to Change the Votes"
 subtitle: "When the people drawing the electoral map can influence who wins, democracy may be compromised before a single vote is cast."
 category: "Politics"
-cover: "/assets/uploads/1795925077890-Gerrymandered_India__Drawing_the_Lines.avif"
+cover: "/assets/uploads/1795925077890-Gerrymandered_India__Drawing_the_Lines.webp"
 preview: "Democracy isn't just about pressing a button on election day—it's about who gets to draw the map where those votes are counted."
 ---
 

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "A Prison I Keep Returning To"
 subtitle: "Some wounds stop bleeding, but somehow never stop hurting."
 category: "Life"
-cover: "/assets/uploads/1794717034828-F932BEC1-3A5A-4DBD-8FF2-41E419526F39.avif"
+cover: "/assets/uploads/1794717034828-F932BEC1-3A5A-4DBD-8FF2-41E419526F39.webp"
 tags:
   - Heartbreak
   - Memory

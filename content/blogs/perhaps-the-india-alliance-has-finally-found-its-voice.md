@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Perhaps the INDIA Alliance Has Finally Found Its Voice"
 subtitle: "The November 1 rally at Ramlila Maidan was more than a protest against electoral irregularities. It offered a glimpse of what a coordinated opposition could look like when its leaders finally stand together."
 category: "Politics"
-cover: "/assets/uploads/1793691341538-thd.avif"
+cover: "/assets/uploads/1793691341538-thd.webp"
 tags:
   - INDIA Alliance
   - Indian Politics

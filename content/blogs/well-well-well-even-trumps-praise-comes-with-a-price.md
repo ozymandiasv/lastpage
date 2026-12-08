@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Well, Well, Well. Even Trump's Praise Comes With a Price?"
 subtitle: "When diplomatic influence starts looking like expensive public relations."
 category: "Politics"
-cover: "/assets/uploads/1794192137270-ddc.avif"
+cover: "/assets/uploads/1794192137270-ddc.webp"
 tags:
   - Donald Trump
   - Narendra Modi

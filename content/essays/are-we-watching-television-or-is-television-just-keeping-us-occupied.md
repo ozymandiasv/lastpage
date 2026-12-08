@@ -12,7 +12,7 @@ tags:
 title: "Are We Watching Television, or Is Television Just Keeping Us Occupied?"
 subtitle: "When television is designed to compete with our attention rather than command it, perhaps the problem isn't that we have too little time for entertainment, but that we have too much of it."
 category: "Media"
-cover: "/assets/uploads/1796445364822-Moody_Watercolour_Night_In.avif"
+cover: "/assets/uploads/1796445364822-Moody_Watercolour_Night_In.webp"
 preview: "Are streaming platforms crafting shows meant for background noise while we scroll? Or have we lost our capacity for sustained attention?"
 ---
 

@@ -12,7 +12,7 @@ tags:
 title: "Delimitation: Is India About to Redraw Its Political Balance?"
 subtitle: "The proposed expansion of the Lok Sabha may preserve the existing proportion of seats across states, but the question is whether that is enough to protect India's federal balance."
 category: "Politics"
-cover: "/assets/uploads/1795763162208-Mapping_India_s_Constituencies.avif"
+cover: "/assets/uploads/1795763162208-Mapping_India_s_Constituencies.webp"
 preview: "Redrawing India's political map isn't just a mathematical adjustment—it's a high-stakes question of power, federalism, and regional fairness."
 ---
 

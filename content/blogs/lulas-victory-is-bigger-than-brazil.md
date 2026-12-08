@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Lula's Victory Is Bigger Than Brazil"
 subtitle: "A victory for the Brazilian left, a setback for Trump's political ambitions, and a little more hope for the Amazon and the planet."
 category: "Politics"
-cover: "/assets/uploads/1793011938534-image.avif"
+cover: "/assets/uploads/1793011938534-image.webp"
 tags:
   - Lula
   - Brazil

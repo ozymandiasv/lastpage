@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Midterms: Is Trump About to Lose His Grip on Washington?"
 subtitle: "Why America’s November elections matter, how Congress works, and why the results could become a serious problem for Donald Trump."
 category: "Politics"
-cover: "/assets/uploads/1793337945570-1image.avif"
+cover: "/assets/uploads/1793337945570-1image.webp"
 tags:
   - US Politics
   - Midterm Elections

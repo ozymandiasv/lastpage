@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "One Light-Day Away"
 subtitle: "Voyager 1, humanity's most distant traveller, and the extraordinary distance between us and the universe."
 category: "Science"
-cover: "/assets/uploads/1794983417503-Voyager_Probe_Beneath_the_Milky_Way.avif"
+cover: "/assets/uploads/1794983417503-Voyager_Probe_Beneath_the_Milky_Way.webp"
 tags:
   - Voyager 1
   - Space Exploration

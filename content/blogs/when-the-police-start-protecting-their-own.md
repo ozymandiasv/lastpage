@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When the Police Start Protecting Their Own"
 subtitle: "What happens when accountability becomes weaker than the uniform?"
 category: "Politics"
-cover: "/assets/uploads/1791179856619-image.avif"
+cover: "/assets/uploads/1791179856619-image.webp"
 tags:
   - Delhi Police
   - Police Accountability

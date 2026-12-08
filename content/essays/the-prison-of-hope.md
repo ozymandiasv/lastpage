@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Prison of Hope"
 subtitle: "The most dangerous prisons are not the ones that lock us in, but the ones that convince us our life begins somewhere else."
 category: "Philosophy"
-cover: "/assets/uploads/1792805467524-image.avif"
+cover: "/assets/uploads/1792805467524-image.webp"
 tags:
   - The Dark Knight Rises
   - The Shawshank Redemption

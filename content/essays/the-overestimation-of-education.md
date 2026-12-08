@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Overestimation of Education"
 subtitle: "Education gives you knowledge about specific things, not judgment about everything else."
 category: "Philosophy"
-cover: "/assets/uploads/1789880545100-image.avif"
+cover: "/assets/uploads/1789880545100-image.webp"
 tags:
   - Education
   - Rationality

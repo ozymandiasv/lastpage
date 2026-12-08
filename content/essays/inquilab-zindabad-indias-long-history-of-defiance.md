@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Inquilab Zindabad: India’s Long History of Defiance"
 subtitle: "From the revolts against colonial rule to the Emergency and the protests of today, India’s history belongs to those who refused to be silenced."
 category: "History"
-cover: "/assets/uploads/1791688041170-image.avif"
+cover: "/assets/uploads/1791688041170-image.webp"
 tags:
   - India
   - History

@@ -12,7 +12,7 @@ tags:
 title: "B. R. Ambedkar: The Architect Who Warned Us About Democracy"
 subtitle: "From a warning against political hero-worship to his vision of a socially democratic India, Ambedkar's ideas remain uncomfortable, relevant and worth revisiting."
 category: "Politics"
-cover: "/assets/uploads/1796576088214-Ambedkar_in_a_Thoughtful_Library_Portrait.avif"
+cover: "/assets/uploads/1796576088214-Ambedkar_in_a_Thoughtful_Library_Portrait.webp"
 preview: "Beyond the ceremonial speeches, Ambedkar's sharpest warnings about hero-worship and federal imbalance feel urgently relevant today."
 ---
 

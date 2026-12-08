@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "China Is Taking Another Step Into the Future"
 subtitle: "The CE-25A, electric aviation and a country that seems determined to surprise the world."
 category: "Technology"
-cover: "/assets/uploads/1794977851169-COMAC_CE-25A_Takes_Flight.avif"
+cover: "/assets/uploads/1794977851169-COMAC_CE-25A_Takes_Flight.webp"
 tags:
   - Electric Aviation
   - China

@@ -16,3 +16,6 @@ node_modules/
 tailscale-config/
 tailscale-state/
 docker-compose.yml
+
+# Local server image decoder runtime
+.runtime/

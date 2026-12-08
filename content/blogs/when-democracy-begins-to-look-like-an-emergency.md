@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When Democracy Begins to Look Like an Emergency"
 subtitle: "You do not need to declare an Emergency to make people feel that their democratic freedoms are under threat."
 category: "Politics"
-cover: "/assets/uploads/1791618327719-image.avif"
+cover: "/assets/uploads/1791618327719-image.webp"
 tags:
   - Democracy
   - Delhi Protests

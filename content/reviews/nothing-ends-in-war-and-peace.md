@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Nothing Ends in War and Peace"
 subtitle: "Tolstoy wrote a novel about war, history, love, death, and redemption, only to arrive at the unsettling possibility that life never really resolves at all."
 category: "Literature"
-cover: "/assets/uploads/1791516113303-image.avif"
+cover: "/assets/uploads/1791516113303-image.webp"
 reviewType: "Book"
 rating: 10
 tags:

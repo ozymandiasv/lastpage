@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The World Is Burning Red And Are We Witnessing a Global Left Uprising?"
 subtitle: "From France to Albania, Argentina to India, the streets are filling with angry citizens, students and workers. The flags may differ, the demands may not be identical, but something is happening that deserves our attention."
 category: "Politics"
-cover: "/assets/uploads/1792341744290-image.avif"
+cover: "/assets/uploads/1792341744290-image.webp"
 tags:
   - Global Protests
   - Austerity

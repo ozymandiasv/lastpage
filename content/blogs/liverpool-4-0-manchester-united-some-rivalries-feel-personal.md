@@ -12,7 +12,7 @@ tags:
 title: "Liverpool 4-0 Manchester United: Some Rivalries Feel Personal"
 subtitle: "A brilliant Sunday at Anfield, with football that was even better than the scoreline."
 category: "Sports"
-cover: "/assets/uploads/1795483271334-Watercolour_Liverpool_Celebration.avif"
+cover: "/assets/uploads/1795483271334-Watercolour_Liverpool_Celebration.webp"
 preview: "Sunday's 4-0 thrashing at Anfield was an absolute treat. Watching United unravel always feels a bit more personal."
 ---
 

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When a Political Defeat Becomes an International Problem"
 subtitle: "Lula’s victory is about more than Brazil’s domestic politics. It challenges Trump’s influence in Latin America, raises questions about American intervention, and exposes how headlines can shape our understanding of political accountability."
 category: "Politics"
-cover: "/assets/uploads/1793253757732-image1.avif"
+cover: "/assets/uploads/1793253757732-image1.webp"
 tags:
   - Brazil
   - Geopolitics

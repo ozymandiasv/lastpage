@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "When Dissent Lands in Jail, Political Differences Must Take a Back Seat"
 subtitle: "The detention of CJP leaders Saurav Das and Ashutosh Ranka raises questions about the right to protest, the limits of state power and the need for opposition unity."
 category: "Politics"
-cover: "/assets/uploads/1791957169888-image.avif"
+cover: "/assets/uploads/1791957169888-image.webp"
 tags:
   - Democratic Rights
   - Political Dissent

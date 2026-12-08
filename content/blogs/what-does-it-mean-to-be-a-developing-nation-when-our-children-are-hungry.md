@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "What Does It Mean to Be a Developing Nation When Our Children Are Hungry?"
 subtitle: "Three in every ten Indian children under five suffer from stunted growth. What does that say about the country we are building?"
 category: "Culture"
-cover: "/assets/uploads/1792656239458-image.avif"
+cover: "/assets/uploads/1792656239458-image.webp"
 tags:
   - India
   - Child Malnutrition

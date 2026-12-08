@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Ramayana: Mythology, History or Both?"
 subtitle: "Separating historical evidence from literary tradition, and understanding what an ancient epic can tell us about the people who created it."
 category: "History"
-cover: "/assets/uploads/1794190915958-dfd.avif"
+cover: "/assets/uploads/1794190915958-dfd.webp"
 tags:
   - Ramayana
   - History vs Mythology

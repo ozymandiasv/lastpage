@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Quiet Way to Silence a Newsroom"
 subtitle: "Access, not censorship, is becoming the tool of choice for governments who dislike scrutiny."
 category: "Politics"
-cover: "/assets/uploads/1789783674237-image.avif"
+cover: "/assets/uploads/1789783674237-image.webp"
 tags:
   - Press Freedom
   - Donald Trump

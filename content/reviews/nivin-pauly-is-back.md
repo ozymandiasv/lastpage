@@ -8,7 +8,7 @@ subtitle: "How Bethlehem Kudumba Unit turned Nivin Pauly from a fading star back
 category: "Media"
 reviewType: "Movie"
 rating: 7
-cover: "/assets/uploads/1789453290109-1789398066649-image.avif"
+cover: "/assets/uploads/1789453290109-1789398066649-image.webp"
 tags:
   - Nivin Pauly
   - Bethlehem Kudumba Unit

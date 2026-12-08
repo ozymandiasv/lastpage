@@ -13,7 +13,7 @@ tags:
 title: "Gone Girl: What a Brilliantly Manipulative Woman"
 subtitle: "I could predict much of the story, but the way Gillian Flynn brings everything together makes this one hell of a thriller."
 category: "Media"
-cover: "/assets/uploads/1796135779733-Moody_Watercolour_Portrait_in_a_Home.avif"
+cover: "/assets/uploads/1796135779733-Moody_Watercolour_Portrait_in_a_Home.webp"
 preview: "It took me a month and five other books to finish Gone Girl, but Amy Dunne's brilliant, terrifying manipulation was impossible to forget."
 reviewType: "Book"
 rating: 8.5

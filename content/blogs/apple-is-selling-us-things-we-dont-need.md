@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Apple Is Selling Us Things We Don’t Need"
 subtitle: "From touchscreen MacBooks to glowing logos, the company that once told us not to chase gimmicks seems increasingly interested in selling them. Perhaps the problem is not what technology can do, but what capitalism wants us to buy."
 category: "Technology"
-cover: "/assets/uploads/1793513570805-222.avif"
+cover: "/assets/uploads/1793513570805-222.webp"
 tags:
   - Apple
   - MacBook Pro

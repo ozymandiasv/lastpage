@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Vote Is More Than a Number"
 subtitle: "When questions about electoral rolls become questions about democracy itself."
 category: "Politics"
-cover: "/assets/uploads/1790166827871-image.avif"
+cover: "/assets/uploads/1790166827871-image.webp"
 tags:
   - India
   - Election Commission

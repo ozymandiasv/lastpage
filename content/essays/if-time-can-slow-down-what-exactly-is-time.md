@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "If Time Can Slow Down, What Exactly Is Time?"
 subtitle: "The more I learn about time, the less certain I become about what it actually is."
 category: "Science"
-cover: "/assets/uploads/1792470040763-image.avif"
+cover: "/assets/uploads/1792470040763-image.webp"
 tags:
   - Astrophysics
   - Relativity

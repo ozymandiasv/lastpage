@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Electoral Manipulation Is Not a Machine That Wins Every Election"
 subtitle: "Why BJP losing in Kerala or Tamil Nadu does not automatically disprove allegations of strategic electoral manipulation."
 category: "Politics"
-cover: "/assets/uploads/1791819283486-image.avif"
+cover: "/assets/uploads/1791819283486-image.webp"
 tags:
   - Indian Politics
   - Elections

@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Subjugation is Heredity"
 subtitle: "What 1984 taught me about the difference between being ruled and being led, and how belonging became the leash."
 category: "Philosophy"
-cover: "/assets/uploads/1789906671081-image.avif"
+cover: "/assets/uploads/1789906671081-image.webp"
 tags:
   - George Orwell
   - Power

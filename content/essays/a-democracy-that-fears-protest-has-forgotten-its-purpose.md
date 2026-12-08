@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "A Democracy That Fears Protest Has Forgotten Its Purpose"
 subtitle: "From the Boat Club lawns to Jantar Mantar, the shrinking space for dissent raises a question I cannot ignore: if citizens cannot challenge those in power, what exactly are their democratic rights worth?"
 category: "Politics"
-cover: "/assets/uploads/1792467946992-image.avif"
+cover: "/assets/uploads/1792467946992-image.webp"
 tags:
   - Democracy
   - Protest Rights

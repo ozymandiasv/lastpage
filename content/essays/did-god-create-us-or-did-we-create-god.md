@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Did God Create Us, or Did We Create God?"
 subtitle: "The universe is unimaginably vast, yet humanity seems convinced that the entire exercise revolves around us."
 category: "Philosophy"
-cover: "/assets/uploads/1795316387228-Michelangelo_the_creation_of_adam_meaning_f356496b-ef77-4759-bc81-f23e864cf2b4.avif"
+cover: "/assets/uploads/1795316387228-Michelangelo_the_creation_of_adam_meaning_f356496b-ef77-4759-bc81-f23e864cf2b4.webp"
 tags:
   - Religion
   - God

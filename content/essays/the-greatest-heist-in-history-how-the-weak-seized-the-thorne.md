@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "The Greatest Heist in History: How the weak seized the Thorne"
 subtitle: "Has Any Conqueror in History Done More Damage Than the One Who Never Raised a Weapon?"
 category: "Philosophy"
-cover: "/assets/uploads/1792805232601-image.avif"
+cover: "/assets/uploads/1792805232601-image.webp"
 tags:
   - Philosophy
   - Nietzsche

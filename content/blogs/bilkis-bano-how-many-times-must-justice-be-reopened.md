@@ -6,7 +6,7 @@ publishStatus: "published"
 title: "Bilkis Bano: How Many Times Must Justice Be Reopened?"
 subtitle: "When the courts revisit the liberty of the convicted, who remembers the lives that were taken?"
 category: "Politics"
-cover: "/assets/uploads/1794827082482-Supreme_Court_of_India_in_Watercolour.avif"
+cover: "/assets/uploads/1794827082482-Supreme_Court_of_India_in_Watercolour.webp"
 tags:
   - Bilkis Bano
   - Supreme Court of India

@@ -5,7 +5,7 @@ date: "2026-10-25"
 publishStatus: "published"
 title: "The Internet Is Showing Its Cracks, and Quantum Computing Is Waiting"
 subtitle: "A critical flaw in PHP has exposed how fragile our digital world can be. As AI accelerates cyberattacks and quantum computing threatens the foundations of encryption, the internet we know may be approaching its biggest transformation yet."
-cover: "/assets/uploads/1792890731249-image.avif"
+cover: "/assets/uploads/1792890731249-image.webp"
 tags:
   - Cybersecurity
   - PHP Vulnerabilities

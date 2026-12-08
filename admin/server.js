@@ -748,47 +748,13 @@ route('GET', '/api/media', async (req, res) => {
   sendJson(res, 200, files);
 });
 const IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.tiff', '.webp', '.avif']);
-const AVIFDEC_BIN = path.join(ROOT, '.runtime', 'avif', 'usr', 'bin', 'avifdec');
-const AVIFDEC_LIBS = path.join(ROOT, '.runtime', 'avif', 'usr', 'lib', 'x86_64-linux-gnu');
-
-function runImageTool(command, args, options = {}) {
-  return new Promise((resolve, reject) => {
-    execFile(command, args, { timeout: 120000, maxBuffer: 8 * 1024 * 1024, ...options }, (error, stdout, stderr) => {
-      if (error) {
-        error.toolOutput = stderr || stdout || '';
-        reject(error);
-      } else resolve({ stdout, stderr });
-    });
-  });
-}
-
 async function normalizeImageToWebp(inputBuffer, inputExt) {
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'last-page-image-'));
-  const inputPath = path.join(tempDir, `source${inputExt}`);
-  const decodedPath = path.join(tempDir, 'decoded.png');
-  const outputPath = path.join(tempDir, 'normalized.webp');
-  fs.writeFileSync(inputPath, inputBuffer);
-  try {
-    let rasterPath = inputPath;
-    if (inputExt === '.avif') {
-      const env = {
-        ...process.env,
-        LD_LIBRARY_PATH: [AVIFDEC_LIBS, process.env.LD_LIBRARY_PATH].filter(Boolean).join(':'),
-      };
-      await runImageTool(AVIFDEC_BIN, ['--no-strict', inputPath, decodedPath], { env });
-      rasterPath = decodedPath;
-    }
-    await runImageTool('ffmpeg', [
-      '-hide_banner', '-loglevel', 'error', '-y', '-i', rasterPath,
-      '-map', '0:v:0', '-c:v', 'libwebp', '-quality', '90', '-compression_level', '6',
-      '-f', 'webp', outputPath,
-    ]);
-    const output = fs.readFileSync(outputPath);
-    if (!output.length) throw new Error('The image converter returned an empty file.');
-    return output;
-  } finally {
-    fs.rmSync(tempDir, { recursive: true, force: true });
-  }
+  const output = await sharp(inputBuffer, { animated: inputExt === ".gif" })
+    .rotate()
+    .webp({ quality: 90, effort: 6, smartSubsample: true })
+    .toBuffer();
+  if (!output.length) throw new Error("The image converter returned an empty file.");
+  return output;
 }
 
 route('POST', '/api/media', async (req, res, params, body) => {

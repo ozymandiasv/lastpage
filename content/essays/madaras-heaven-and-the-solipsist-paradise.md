@@ -1,7 +1,7 @@
 ---
 type: "Essay"
 published: false
-date: "2026-12-09"
+date: "2026-12-08"
 publishStatus: "scheduled"
 tags:
   - Philosophy
@@ -9,7 +9,7 @@ tags:
   - Pop Culture
   - Existentialism
   - Simulation Theory
-scheduledDate: "2026-12-09"
+scheduledDate: "2026-12-08"
 title: "Madara’s Heaven and the Solipsist Paradise"
 subtitle: "Why an anime villain's ultimate illusion might present a more compelling vision of peace than traditional theology."
 category: "Philosophy"

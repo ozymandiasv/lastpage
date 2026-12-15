@@ -4,6 +4,13 @@
   <link>https://lastpage-oiv.vercel.app</link>
   <description>Essays, blogs, reviews, notes and verse by O IV.</description>
   <item>
+    <title>The Barber Kept His Chair</title>
+    <link>https://lastpage-oiv.vercel.app/blog/the-barber-kept-his-chair/</link>
+    <guid>https://lastpage-oiv.vercel.app/blog/the-barber-kept-his-chair/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Pune’s demolition drive has brought encroachment back into the conversation, but the way people talk about those losing their homes and livelihoods has been troubling me.</description>
+  </item>
+  <item>
     <title>Bouma: A Good Idea That Loses Its Way</title>
     <link>https://lastpage-oiv.vercel.app/review/bouma-a-good-idea-that-loses-its-way/</link>
     <guid>https://lastpage-oiv.vercel.app/review/bouma-a-good-idea-that-loses-its-way/</guid>
@@ -275,12 +282,5 @@
     <guid>https://lastpage-oiv.vercel.app/blog/the-ai-bubble-havent-we-seen-this-before/</guid>
     <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     <description>Market crashes, technological revolutions and why the recent sell-off doesn't necessarily mean AI is going anywhere.</description>
-  </item>
-  <item>
-    <title>Welcome to the Zeptoverse: How Small Can Reality Get?</title>
-    <link>https://lastpage-oiv.vercel.app/blog/welcome-to-the-zeptoverse-how-small-can-reality-get/</link>
-    <guid>https://lastpage-oiv.vercel.app/blog/welcome-to-the-zeptoverse-how-small-can-reality-get/</guid>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-    <description>From particles a trillionth of a billionth of a metre across to the mysteries of dark matter and the origins of our universe.</description>
   </item>
 </channel></rss>

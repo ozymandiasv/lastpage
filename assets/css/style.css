@@ -169,7 +169,7 @@ button { font-family: inherit; }
 
 /* ---------- Essays / Blogs rows (5 desktop, swipe mobile) ---------- */
 .card-row {
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px;
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px;
   padding-bottom: 8px;
 }
 .essay-card, .blog-card {
@@ -179,16 +179,16 @@ button { font-family: inherit; }
 }
 .essay-card:hover, .blog-card:hover { border-color: var(--border); transform: translateY(-2px); }
 @media (min-width: 901px) {
-  .card-row > a:nth-child(6) { display: none; }
+  /* all 6 cards shown */
 }
-.essay-card-img, .blog-card-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: var(--bg3); }
-.essay-card-title, .blog-card-title { font-family: var(--serif); font-size: 14.5px; font-weight: 600; line-height: 1.38; padding: 12px 14px 4px; }
-.essay-card-meta, .blog-card-meta { font-size: 11px; color: var(--text3); padding: 0 14px 14px; }
+.essay-card-img, .blog-card-img { width: 100%; aspect-ratio: 16/10; object-fit: cover; background: var(--bg3); }
+.essay-card-title, .blog-card-title { font-family: var(--serif); font-size: 13px; font-weight: 600; line-height: 1.34; padding: 9px 10px 3px; }
+.essay-card-meta, .blog-card-meta { font-size: 10.5px; color: var(--text3); padding: 0 10px 10px; }
 
 @media (max-width: 900px) {
   .card-row {
-    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62vw;
-    overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 0 -5vw;
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42vw;
+    overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin: 0 -5vw;
     padding-left: 5vw; padding-right: 0; padding-bottom: 8px;
     scrollbar-width: none;
   }

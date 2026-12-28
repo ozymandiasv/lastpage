@@ -230,12 +230,12 @@ console.log('Building homepage…');
   const heroSideL = topFeatured.slice(0, 2);
   const heroSideR = topFeatured.slice(2, 4);
 
-  const homeNotes = notes.slice(0, 6).map(n => ({
+  const homeNotes = notes.slice(0, 12).map(n => ({
     url: n.url,
     textShort: excerpt(n.bodyHtml, 90),
     dateLabel: formatDate(n.date),
   }));
-  const homeVerses = verses.slice(0, 3).map(v => ({
+  const homeVerses = verses.slice(0, 8).map(v => ({
     url: v.url,
     title: v.title,
     preview: v.preview || excerpt(v.bodyHtml, 90),

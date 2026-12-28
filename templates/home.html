@@ -7,37 +7,7 @@
 <div id="progress-bar"></div>
 {{> nav}}
 
-<!-- HERO: Top 5 featured across Essays + Blogs -->
-<div class="hero-section">
-  <div class="hero-side left">
-    {{#each heroSideL}}
-    <a href="{{url}}" class="hero-side-post">
-      {{#if cover}}<img class="hero-side-img" src="{{cover}}" alt="{{title}}" loading="eager">{{/if}}
-      <div class="hero-side-title">{{title}}</div>
-      <div class="hero-side-meta">{{dateLabel}} · {{author}}</div>
-    </a>
-    {{/each}}
-  </div>
-
-  <a href="{{heroMain.url}}" class="hero-main">
-    {{#if heroMain.cover}}<img class="hero-main-img" src="{{heroMain.cover}}" alt="{{heroMain.title}}" loading="eager">{{/if}}
-    <div class="hero-main-title">{{heroMain.title}}</div>
-    {{#if heroMain.subtitle}}<div class="hero-main-sub">{{heroMain.subtitle}}</div>{{/if}}
-    <div class="hero-main-meta">{{heroMain.dateLabel}} · {{author}}</div>
-  </a>
-
-  <div class="hero-side right">
-    {{#each heroSideR}}
-    <a href="{{url}}" class="hero-side-post">
-      {{#if cover}}<img class="hero-side-img" src="{{cover}}" alt="{{title}}" loading="eager">{{/if}}
-      <div class="hero-side-title">{{title}}</div>
-      <div class="hero-side-meta">{{dateLabel}} · {{author}}</div>
-    </a>
-    {{/each}}
-  </div>
-</div>
-
-<!-- ESSAYS -->
+<!-- ROW 1: ESSAYS -->
 <div class="section">
   <div class="section-header">
     <div class="section-title">Essays</div>
@@ -48,13 +18,46 @@
     <a href="{{url}}" class="essay-card">
       {{#if cover}}<img class="essay-card-img" src="{{cover}}" alt="{{title}}" loading="lazy">{{/if}}
       <div class="essay-card-title">{{title}}</div>
+      {{#if preview}}<div class="essay-card-preview">{{preview}}</div>{{/if}}
       <div class="essay-card-meta">{{dateLabel}} · {{author}}</div>
     </a>
     {{/each}}
   </div>
 </div>
 
-<!-- BLOGS -->
+<!-- HERO: Top 5 featured across Essays + Blogs + Reviews -->
+<div class="hero-section">
+  <div class="hero-side left">
+    {{#each heroSideL}}
+    <a href="{{url}}" class="hero-side-post">
+      {{#if cover}}<img class="hero-side-img" src="{{cover}}" alt="{{title}}" loading="eager">{{/if}}
+      <div class="hero-side-title">{{title}}</div>
+      {{#if preview}}<div class="hero-side-preview">{{preview}}</div>{{/if}}
+      <div class="hero-side-meta">{{dateLabel}} · {{author}}</div>
+    </a>
+    {{/each}}
+  </div>
+
+  <a href="{{heroMain.url}}" class="hero-main">
+    {{#if heroMain.cover}}<img class="hero-main-img" src="{{heroMain.cover}}" alt="{{heroMain.title}}" loading="eager">{{/if}}
+    <div class="hero-main-title">{{heroMain.title}}</div>
+    {{#if heroMain.preview}}<div class="hero-main-sub">{{heroMain.preview}}</div>{{/if}}
+    <div class="hero-main-meta">{{heroMain.dateLabel}} · {{author}}</div>
+  </a>
+
+  <div class="hero-side right">
+    {{#each heroSideR}}
+    <a href="{{url}}" class="hero-side-post">
+      {{#if cover}}<img class="hero-side-img" src="{{cover}}" alt="{{title}}" loading="eager">{{/if}}
+      <div class="hero-side-title">{{title}}</div>
+      {{#if preview}}<div class="hero-side-preview">{{preview}}</div>{{/if}}
+      <div class="hero-side-meta">{{dateLabel}} · {{author}}</div>
+    </a>
+    {{/each}}
+  </div>
+</div>
+
+<!-- ROW 2: BLOGS -->
 <div class="section">
   <div class="section-header">
     <div class="section-title">Blogs</div>
@@ -65,6 +68,7 @@
     <a href="{{url}}" class="blog-card">
       {{#if cover}}<img class="blog-card-img" src="{{cover}}" alt="{{title}}" loading="lazy">{{/if}}
       <div class="blog-card-title">{{title}}</div>
+      {{#if preview}}<div class="blog-card-preview">{{preview}}</div>{{/if}}
       <div class="blog-card-meta">{{dateLabel}} · {{author}}</div>
     </a>
     {{/each}}
@@ -107,7 +111,7 @@
         <div class="recent-post-body">
           <div class="recent-post-type">{{type}}</div>
           <div class="recent-post-title">{{title}}</div>
-          {{#if subtitle}}<div class="recent-post-sub">{{subtitle}}</div>{{/if}}
+          {{#if preview}}<div class="recent-post-sub">{{preview}}</div>{{/if}}
           <div class="recent-post-meta">{{dateLabel}} · {{author}}</div>
         </div>
         {{#if cover}}<img class="recent-post-img" src="{{cover}}" alt="{{title}}" loading="lazy">{{/if}}
@@ -149,7 +153,6 @@
   </div>
 
 </div>
-
 
 {{> footer}}
 {{> scripts}}

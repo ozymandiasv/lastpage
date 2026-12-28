@@ -36,7 +36,7 @@
       </div>
       <div class="review-meta-item">
         <span class="review-meta-label">Stars</span>
-        <span class="stars">{{starsDisplay}}</span>
+        <span class="stars">{{{starsDisplay}}}</span>
       </div>
     </div>
     {{/if}}
@@ -46,7 +46,7 @@
     {{#if tags}}
     <div class="post-tags">
       {{#each tags}}
-      <span class="notion-tag tag-{{colour}}">{{name}}</span>
+      <a href="/tag/{{slug}}/" class="notion-tag tag-{{colour}}">{{name}}</a>
       {{/each}}
     </div>
     {{/if}}

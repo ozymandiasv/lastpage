@@ -15,7 +15,7 @@
   {{#if tags}}
   <div class="post-tags" style="justify-content:center;margin-top:44px;padding-top:28px;border-top:0.5px solid var(--border2);">
     {{#each tags}}
-    <span class="notion-tag tag-{{colour}}">{{name}}</span>
+    <a href="/tag/{{slug}}/" class="notion-tag tag-{{colour}}">{{name}}</a>
     {{/each}}
   </div>
   {{/if}}

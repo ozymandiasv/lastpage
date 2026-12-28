@@ -79,7 +79,12 @@ function shareLinks(pageUrl, title) {
   };
 }
 function tagObjs(tags) {
-  return (tags || []).map(name => ({ name, colour: tagColour(name) }));
+  return (tags || []).map(name => ({ name, colour: tagColour(name), slug: slugifyPath(name) }));
+}
+function renderStars(stars) {
+  if (!stars) return "";
+  const halfSvg = `<svg class="star-half" viewBox="0 0 24 24" aria-label="half star"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v15.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>`;
+  return "★".repeat(stars.full) + (stars.half ? halfSvg : "") + "☆".repeat(stars.empty);
 }
 function navWithActive(active) {
   return CONFIG.nav.map(n => ({ ...n, isActive: n.active === active, hideMob: false }));
@@ -254,6 +259,7 @@ console.log('Building homepage…');
     type: p.type,
     title: p.title,
     subtitle: p.subtitle,
+    preview: p.preview || p.subtitle || "",
     cover: p.cover,
     dateLabel: formatDate(p.date),
     author: CONFIG.author,
@@ -269,12 +275,12 @@ console.log('Building homepage…');
     path: '/',
     nav: navWithActive('home'),
     aboutActive: false,
-    heroSideL: heroSideL.map(p => ({ url: p.url, title: p.title, cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
-    heroSideR: heroSideR.map(p => ({ url: p.url, title: p.title, cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
-    heroMain: heroMain ? { url: heroMain.url, title: heroMain.title, subtitle: heroMain.subtitle, cover: heroMain.cover, dateLabel: formatDate(heroMain.date) } : {},
+    heroSideL: heroSideL.map(p => ({ url: p.url, title: p.title, preview: p.preview || p.subtitle || "", cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
+    heroSideR: heroSideR.map(p => ({ url: p.url, title: p.title, preview: p.preview || p.subtitle || "", cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
+    heroMain: heroMain ? { url: heroMain.url, title: heroMain.title, subtitle: heroMain.subtitle, preview: heroMain.preview || heroMain.subtitle || "", cover: heroMain.cover, dateLabel: formatDate(heroMain.date) } : {},
     author: CONFIG.author,
-    essayRow: essayRow.map(p => ({ url: p.url, title: p.title, cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
-    blogRow: blogRow.map(p => ({ url: p.url, title: p.title, cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
+    essayRow: essayRow.map(p => ({ url: p.url, title: p.title, preview: p.preview || p.subtitle || "", cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
+    blogRow: blogRow.map(p => ({ url: p.url, title: p.title, preview: p.preview || p.subtitle || "", cover: p.cover, dateLabel: formatDate(p.date), author: CONFIG.author })),
     notes: homeNotes,
     verses: homeVerses,
     postDatesCsv: postDates.join(','),
@@ -294,7 +300,7 @@ for (const post of articleTypes) {
   const toc = extractToc(post.bodyHtml);
   const isReview = post.type === 'Review';
   const stars = isReview ? starRating(post.rating) : null;
-  const starsDisplay = stars ? '★'.repeat(stars.full) + (stars.half ? '⯨' : '') + '☆'.repeat(stars.empty) : '';
+  const starsDisplay = renderStars(stars);
 
   const html = render('article', baseCtx({
     title: `${post.title} — ${CONFIG.siteName}`,
@@ -411,6 +417,7 @@ for (const t of CONFIG.contentTypes) {
       title: p.title,
       titleLower: p.title.toLowerCase(),
       subtitle: p.subtitle,
+    preview: p.preview || p.subtitle || "",
       subLower: (p.subtitle || '').toLowerCase(),
       cover: p.cover,
       type: p.type,
@@ -419,7 +426,7 @@ for (const t of CONFIG.contentTypes) {
       author: CONFIG.author,
       reviewType: p.reviewType,
       rating: p.rating,
-      starsDisplay: stars ? '★'.repeat(stars.full) + (stars.half ? '⯨' : '') + '☆'.repeat(stars.empty) : '',
+      starsDisplay: renderStars(stars),
       preview: p.preview || excerpt(p.bodyHtml, 140),
     };
   });
@@ -474,6 +481,42 @@ for (const cat of CONFIG.categories) {
 }
 
 // ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// /tag/{slug}/ pages
+// ---------------------------------------------------------------------------
+
+console.log('Building tag pages…');
+{
+  const tagMap = new Map();
+  for (const p of allDated) {
+    for (const rawTag of (p.tags || [])) {
+      const name = String(rawTag).trim();
+      if (!name) continue;
+      const slug = slugifyPath(name);
+      if (!slug) continue;
+      if (!tagMap.has(slug)) tagMap.set(slug, { name, posts: [] });
+      tagMap.get(slug).posts.push(p);
+    }
+  }
+  for (const [slug, info] of tagMap.entries()) {
+    const months = groupByMonth(info.posts);
+    const html = render('archive', baseCtx({
+      title: `#${info.name} — ${CONFIG.siteName}`,
+      description: `All pieces tagged ${info.name}.`,
+      path: `/tag/${slug}/`,
+      nav: navWithActive(''),
+      aboutActive: false,
+      backHref: '/archive/',
+      backLabel: 'Archive',
+      sub: `${info.posts.length} piece${info.posts.length === 1 ? '' : 's'} tagged #${info.name}.`,
+      showPills: false,
+      isEmpty: info.posts.length === 0,
+      months,
+    }));
+    writePage(`/tag/${slug}/`, html);
+  }
+}
+
 // /archive/ — everything, grouped by month, with type filter pills
 // ---------------------------------------------------------------------------
 
@@ -528,6 +571,7 @@ console.log('Building search…');
   const searchIndex = allDated.map(p => ({
     title: p.title,
     subtitle: p.subtitle,
+    preview: p.preview || p.subtitle || "",
     preview: p.preview || excerpt(p.bodyHtml, 200),
     type: p.type,
     category: p.category,

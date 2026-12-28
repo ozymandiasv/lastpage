@@ -291,6 +291,47 @@ function collectStyleSamples() {
   return samples;
 }
 
+function collectExistingTags() {
+  const counts = new Map();
+  const root = path.join(__dirname, "..", "content");
+  function walk(dir) {
+    let entries;
+    try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
+    for (const ent of entries) {
+      const full = path.join(dir, ent.name);
+      if (ent.isDirectory()) { walk(full); continue; }
+      if (!ent.name.endsWith(".md")) continue;
+      let raw;
+      try { raw = fs.readFileSync(full, "utf8"); } catch { continue; }
+      const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+      if (!m) continue;
+      const fm = m[1];
+      const inline = fm.match(/^tags:\s*\[(.*)\]\s*$/m);
+      if (inline) {
+        for (const item of inline[1].split(",")) {
+          const t = item.trim().replace(/^["']|["']$/g, "");
+          if (t) counts.set(t, (counts.get(t) || 0) + 1);
+        }
+      } else {
+        const block = fm.match(/^tags:\s*\r?\n((?:[ \t]*-.*\r?\n?)*)/m);
+        if (block) {
+          for (const line of block[1].split(/\r?\n/)) {
+            const lm = line.match(/^\s*-\s*(.+?)\s*$/);
+            if (lm) {
+              const t = lm[1].replace(/^["']|["']$/g, "");
+              if (t) counts.set(t, (counts.get(t) || 0) + 1);
+            }
+          }
+        }
+      }
+    }
+  }
+  walk(root);
+  return Array.from(counts.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([name]) => name);
+}
+
 function geminiPromptFor(actionOrActions, body, meta) {
   const style = JSON.stringify(writingStyleReport(), null, 2);
   const context = JSON.stringify({
@@ -361,8 +402,16 @@ ${body}`;
   }
 
   if (has('tags_preview')) {
+    const existingTags = collectExistingTags();
+    const tagListText = existingTags.length
+      ? existingTags.slice(0, 200).join(", ")
+      : "(none yet)";
     tasks.push(`TAGS & PREVIEW TASK (produce "tags" and "preview"):
+- EXISTING CANONICAL TAGS ON THIS SITE (sorted by usage):
+  ${tagListText}
 - "tags": Array of 4 to 6 relevant tags matching the piece.
+  * CRITICAL: ALWAYS reuse an existing canonical tag from the list above whenever a concept/person/place/topic already exists there. Do NOT invent spelling or nickname variants (e.g. if "Lionel Messi" exists, use "Lionel Messi" — NOT "Messi" or "Leo Messi").
+  * Only create a brand-new tag when nothing in the existing list accurately fits. Keep new tags clean, canonical Title Case.
 - "preview": 1-2 sentence engaging summary (under 160 characters) for article card previews and RSS.`);
     jsonFields.push(`  "tags": ["Tag1", "Tag2", "Tag3", "Tag4"]`, `  "preview": "Concise 1-2 sentence preview text."`);
   }

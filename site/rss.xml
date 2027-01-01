@@ -3,4 +3,11 @@
   <title>Last Page</title>
   <link>https://lastpage-oiv.vercel.app</link>
   <description>Essays, blogs, reviews, notes and verse by O IV.</description>
+  <item>
+    <title>Reclaiming My Own Voice</title>
+    <link>https://lastpage-oiv.vercel.app/essay/reclaiming-my-own-voice/</link>
+    <guid>https://lastpage-oiv.vercel.app/essay/reclaiming-my-own-voice/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Trading AI-assisted writing and endless scrolling for books, piano, movies, and a Debian server.</description>
+  </item>
 </channel></rss>

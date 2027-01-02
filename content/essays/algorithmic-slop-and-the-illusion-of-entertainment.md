@@ -1,8 +1,8 @@
 ---
 type: "Essay"
-published: false
+published: true
 date: "2027-01-02"
-publishStatus: "scheduled"
+publishStatus: "published"
 tags:
   - Digital Minimalism
   - Mental Health
@@ -13,7 +13,6 @@ subtitle: "How corporate feeds hijacked our leisure time, and why reclaiming int
 category: "Culture"
 cover: "/assets/uploads/1798631924330-Unknown.webp"
 preview: "Social media algorithms have reduced leisure into mindless friction-free scrolling. It is time to reclaim intentional entertainment."
-scheduledDate: "2027-01-02"
 ---
 
 I wrote about the freedom of entertainment in one of my previous blogs, and I think we need to actively call out this roadblock. I remember when Orkut used to be a thing; you could send scraps, collect testimonials, and constantly check recent profile visitors. That was what social media was supposed to be, a way to connect with friends and people we actually cared about. Gradually, after Facebook came into the picture, the concept shifted from personal posts and shared materials to algorithmic, corporate content. Eventually came influencers and Instagram, until the original intention of social media shrank into endless scrolling and forwarding reels with nothing else in between. Have you even messaged your friends anything other than "check out this reel?" I am not blaming you; my point is simply that this is the trap.
